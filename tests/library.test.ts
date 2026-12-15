@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
-import { parseReadme } from '../scripts/parse-readme'
+import { parseCitation, parseReadme } from '../scripts/parse-readme'
 import { dateRange, discover, parseFeed } from '../scripts/fetch-arxiv'
 import { classify, relevant } from '../scripts/classify'
 import { keys, merge, validate } from '../scripts/merge-papers'
@@ -13,10 +13,19 @@ const now = new Date('2026-12-15T01:17:00Z')
 const xml =
   '<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/"><opensearch:totalResults>1</opensearch:totalResults><entry><id>https://arxiv.org/abs/2612.12345v3</id><published>2026-12-02T01:00:00Z</published><title>Emotion &amp; Prosody in Text-to-Speech</title><summary>A speech benchmark</summary><author><name>Anne Smith</name></author></entry></feed>'
 const automatic = parseFeed(xml).papers[0]
+const markdown = process.env.README_PATH
+  ? readFileSync(process.env.README_PATH, 'utf8')
+  : execFileSync('git', ['show', 'main:README.md'], { encoding: 'utf8' })
+test('Uses the same survey BibTeX on the website and in the README', () => {
+  const snapshot: Library = JSON.parse(readFileSync('data/papers.json', 'utf8'))
+  const bibtex = parseCitation(markdown)
+  assert.equal(snapshot.citation, bibtex)
+  assert.ok(bibtex.startsWith('@inproceedings{xie-etal-2025-towards,'))
+  assert.ok(bibtex.includes('10.18653/v1/2025.emnlp-main.40'))
+  assert.ok(!bibtex.includes('&#x20;'))
+  assert.throws(() => parseCitation('## Citation\nMissing entry'))
+})
 test('Imports the full README including old records, retaining links and tags', () => {
-  const markdown = process.env.README_PATH
-    ? readFileSync(process.env.README_PATH, 'utf8')
-    : execFileSync('git', ['show', 'main:README.md'], { encoding: 'utf8' })
   const rows = parseReadme(markdown)
   validate(rows)
   const papers = merge(rows)

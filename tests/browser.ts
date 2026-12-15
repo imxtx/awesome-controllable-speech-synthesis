@@ -18,6 +18,45 @@ try {
     await page.screenshot({ path: join(tmpdir(), 'tts-' + width + '.png') })
     assert.equal(await page.locator('article').count(), 20)
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
+    // Exercise copying without changing the host clipboard.
+    await page.evaluate(() => {
+      let value = ''
+      Object.defineProperty(navigator, 'clipboard', {
+        value: {
+          async writeText(text: string) {
+            value = text
+          },
+          async readText() {
+            return value
+          },
+        },
+      })
+    })
+    const cite = page.getByRole('button', { name: 'Cite', exact: true })
+    await cite.click()
+    const entry = page.getByLabel('BibTeX citation')
+    const bibtex = await entry.inputValue()
+    assert.ok(bibtex.startsWith('@inproceedings{xie-etal-2025-towards,'))
+    await page.screenshot({ path: join(tmpdir(), 'citation-' + width + '.png') })
+    const copy = page.getByRole('button', { name: 'Copy BibTeX' })
+    await copy.click()
+    assert.equal(await page.evaluate(() => navigator.clipboard.readText()), bibtex)
+    await page.keyboard.press('Escape')
+    assert.ok(await cite.evaluate((el) => document.activeElement === el))
+    await page.evaluate(() => {
+      navigator.clipboard.writeText = async () => {
+        throw Error('Denied')
+      }
+    })
+    await cite.click()
+    await copy.click()
+    await page.getByText(/Text selected/).waitFor()
+    assert.ok(
+      await entry.evaluate(
+        (el: HTMLTextAreaElement) => el.selectionStart === 0 && el.selectionEnd === el.value.length,
+      ),
+    )
+    await page.getByLabel('Close citation').click()
     const input = page.getByLabel('Search papers')
     await page.keyboard.press('/')
     assert(await input.evaluate((el) => document.activeElement === el))

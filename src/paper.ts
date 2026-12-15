@@ -12,7 +12,7 @@ export type Paper = {
   abstract?: string
   added?: string
 }
-export type Library = { updated: string; lastSync?: string; papers: Paper[] }
+export type Library = { updated: string; lastSync?: string; citation: string; papers: Paper[] }
 export function paperKey(p: Paper) {
   return p.arxiv || p.doi || p.title
 }

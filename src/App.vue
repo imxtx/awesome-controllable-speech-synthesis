@@ -18,6 +18,7 @@ import {
 } from 'lucide-vue-next'
 import Wave from './components/Wave.vue'
 import PaperRow from './components/PaperRow.vue'
+import CitationDialog from './components/CitationDialog.vue'
 
 import { paperKey, resources, type Library } from './paper'
 import { countTags, useLibrary, sources, dateLabel } from './composables/library'
@@ -69,7 +70,7 @@ function key(e: KeyboardEvent) {
   if (
     e.key === '/' &&
     !(e.target instanceof HTMLInputElement) &&
-    !drawer.value?.open &&
+    !document.querySelector('dialog[open]') &&
     !e.ctrlKey &&
     !e.metaKey
   ) {
@@ -100,10 +101,13 @@ onUnmounted(() => {
 <template>
   <header>
     <nav class="wrap">
-      <a class="brand" href="./"><img src="/wave.svg" alt="" width="36" />Speech Synthesis</a>
+      <a class="brand" href="./" aria-label="Speech Synthesis home"
+        ><img src="/wave.svg" alt="" width="36" />Speech Synthesis</a
+      >
       <a href="https://aclanthology.org/2025.emnlp-main.40/" target="_blank" rel="noopener"
         ><BookOpen />Survey<ArrowUpRight class="ext"
       /></a>
+      <CitationDialog :bibtex="data.citation" />
       <details ref="menu">
         <summary>Resources <ChevronDown /></summary>
         <div class="menu">

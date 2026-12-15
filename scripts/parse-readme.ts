@@ -1,6 +1,15 @@
 import type { Paper } from '../src/paper'
 export const arxivLink = (id: string) => ({ label: 'Paper', url: 'https://arxiv.org/abs/' + id })
 
+export function parseCitation(markdown: string): string {
+  const section = markdown.split(/^## Citation\s*$/m)[1]?.split(/^## /m)[0]
+  const bibtex = section?.match(/^```bibtex\r?\n([\s\S]+?)\r?\n```/m)?.[1].trim()
+  if (!bibtex?.startsWith('@inproceedings{') || !bibtex.endsWith('}')) {
+    throw Error('Expected a BibTeX entry under the README Citation heading')
+  }
+  return bibtex
+}
+
 function citationParts(text: string) {
   const quoted = text.match(/^(.+?)\s+["“](.+)["”]\s*(.*)$/)
   if (quoted) return quoted.slice(1)

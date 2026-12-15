@@ -1,18 +1,21 @@
 import { readFileSync, writeFileSync, existsSync, renameSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
-import { parseReadme } from './parse-readme'
+import { parseCitation, parseReadme } from './parse-readme'
 import { keys, merge, validate } from './merge-papers'
 import { discover, request } from './fetch-arxiv'
 import type { Library, Paper } from '../src/paper'
 import exclude from '../data/exclude.json'
 
 const file = 'data/papers.json'
-const old: Library = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { papers: [] }
+const old: Pick<Library, 'papers' | 'updated' | 'lastSync'> = existsSync(file)
+  ? JSON.parse(readFileSync(file, 'utf8'))
+  : { updated: '', papers: [] }
 const now = new Date(),
   updated = now.toISOString()
 const markdown = process.env.README_PATH
   ? readFileSync(process.env.README_PATH, 'utf8')
   : execFileSync('git', ['show', 'main:README.md'], { encoding: 'utf8' })
+const citation = parseCitation(markdown)
 const curated = parseReadme(markdown)
 validate(curated)
 const cache = new Map(old.papers.flatMap((p) => keys(p).map((k) => [k, p] as const)))
@@ -92,6 +95,11 @@ console.log({
   lastSync,
 })
 const unchanged = JSON.stringify(output) === JSON.stringify(old.papers)
-const library: Library = { updated: unchanged ? old.updated : updated, lastSync, papers: output }
+const library: Library = {
+  updated: unchanged ? old.updated : updated,
+  lastSync,
+  citation,
+  papers: output,
+}
 writeFileSync(file + '.tmp', JSON.stringify(library, null, 2) + '\n')
 renameSync(file + '.tmp', file)

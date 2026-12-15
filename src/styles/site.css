@@ -836,11 +836,13 @@ body:has(dialog[open]) {
     height: 32px;
   }
 }
-@media (max-width: 365px) {
+@media (max-width: 420px) {
   .brand {
     font-size: 0;
     gap: 0;
   }
+}
+@media (max-width: 365px) {
   .filter svg {
     display: none;
   }
