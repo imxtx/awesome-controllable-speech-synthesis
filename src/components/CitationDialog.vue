@@ -34,7 +34,7 @@ async function copyCitation() {
         <button aria-label="Close citation" @click="dialog?.close()"><X /></button>
       </div>
       <p>
-        If you use our survey or paper library in your research, please cite
+        If you find our survey or paper library helpful in your research, please consider citing
         <a href="https://aclanthology.org/2025.emnlp-main.40/" target="_blank" rel="noopener"
           >Xie et al. (EMNLP 2025)</a
         >.
