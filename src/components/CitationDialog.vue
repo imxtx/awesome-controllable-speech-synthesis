@@ -20,7 +20,7 @@ async function copyCitation() {
 </script>
 
 <template>
-  <button class="cite" aria-haspopup="dialog" @click="dialog?.showModal()"><Quote /> Cite</button>
+  <button class="cite" aria-haspopup="dialog" @click="dialog?.showModal()"><Quote /> Cite This Survey</button>
   <dialog
     ref="dialog"
     class="citation"
@@ -56,6 +56,7 @@ async function copyCitation() {
 <style scoped>
 .cite {
   flex-shrink: 0;
+  white-space: nowrap;
   padding: 8px 15px;
   border-radius: 9px;
   background: #d9233b;

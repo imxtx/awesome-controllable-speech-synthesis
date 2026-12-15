@@ -32,7 +32,7 @@ try {
         },
       })
     })
-    const cite = page.getByRole('button', { name: 'Cite', exact: true })
+    const cite = page.getByRole('button', { name: 'Cite This Survey', exact: true })
     await cite.click()
     const entry = page.getByLabel('BibTeX citation')
     const bibtex = await entry.inputValue()

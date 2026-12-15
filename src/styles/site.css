@@ -99,7 +99,10 @@ header {
 }
 header nav {
   height: 69px;
-  gap: 32px;
+  gap: clamp(15px, 10vw - 65px, 32px);
+}
+.resources-icon {
+  display: none;
 }
 header a,
 summary {
@@ -836,10 +839,21 @@ body:has(dialog[open]) {
     height: 32px;
   }
 }
-@media (max-width: 420px) {
+@media (max-width: 520px) {
   .brand {
     font-size: 0;
     gap: 0;
+  }
+}
+@media (max-width: 375px) {
+  header summary span,
+  header summary .lucide-chevron-down {
+    display: none;
+  }
+  .resources-icon {
+    display: block;
+    width: 20px;
+    height: 20px;
   }
 }
 @media (max-width: 365px) {

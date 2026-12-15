@@ -15,6 +15,7 @@ import {
   PlusCircle,
   RefreshCw,
   SearchX,
+  Menu,
 } from 'lucide-vue-next'
 import Wave from './components/Wave.vue'
 import PaperRow from './components/PaperRow.vue'
@@ -109,7 +110,9 @@ onUnmounted(() => {
       /></a>
       <CitationDialog :bibtex="data.citation" />
       <details ref="menu">
-        <summary>Resources <ChevronDown /></summary>
+        <summary aria-label="Resources">
+          <Menu class="resources-icon" /><span>Resources</span><ChevronDown />
+        </summary>
         <div class="menu">
           <a
             v-for="[name, id] of navLinks"
