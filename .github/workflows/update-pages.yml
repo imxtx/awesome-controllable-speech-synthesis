@@ -1,0 +1,81 @@
+name: Update speech paper library
+
+on:
+  schedule:
+    # 09:17 Asia/Shanghai
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/workflows/update-pages.yml
+
+permissions: {}
+
+concurrency:
+  group: speech-library-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: library
+    env:
+      README_PATH: ${{ github.workspace }}/curated/README.md
+    steps:
+      - name: Read curated list
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          path: curated
+          persist-credentials: false
+      - name: Check out the library
+        uses: actions/checkout@v6
+        with:
+          ref: gh-pages
+          path: library
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: library/package-lock.json
+      - run: npm ci
+      - name: Merge README and arXiv metadata
+        run: npm run sync
+      - run: npm test
+      - run: npm run build
+      - name: Save the validated catalog
+        run: |
+          git add -- data/papers.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh speech paper index' -- data/papers.json
+            git push origin HEAD:gh-pages
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: library/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
