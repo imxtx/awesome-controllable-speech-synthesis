@@ -23,6 +23,12 @@ Text-to-speech (TTS) has advanced from generating natural-sounding speech to ena
 
 ## News
 
+* [2026-12-15] 🚀 We launched the [**Controllable Speech Synthesis website**](https://imxtx.github.io/awesome-controllable-speech-synthesis/)! Search titles, authors, and abstracts, combine tags with AND or OR, and sort papers by publication date. Filter by year, source, or available code, demos, datasets, and models. You can also share a filtered view by copying its URL.
+
+  The website automatically syncs with this README and checks arXiv daily for new TTS papers. Labels distinguish **Curated** papers from **Auto-added** results.
+
+  [![Screenshot of the paper library showing search, tag filters, and papers sorted by publication date](./images/website.png)](https://imxtx.github.io/awesome-controllable-speech-synthesis/)
+
 * [2025-09-29] Our paper has been accepted to the EMNLP 2025 Main Conference.
 
 ## Table of Contents
