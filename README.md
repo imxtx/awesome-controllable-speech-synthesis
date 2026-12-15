@@ -6,7 +6,7 @@ This is an evolving repo for the survey: [Towards Controllable Speech Synthesis 
 
 Text-to-speech (TTS) has advanced from generating natural-sounding speech to enabling fine-grained control over attributes like emotion, timbre, and style. Driven by rising industrial demand and breakthroughs in deep learning, e.g., diffusion and large language models (LLMs), controllable TTS has become a rapidly growing research area. This survey provides the first comprehensive review of controllable TTS methods, from traditional control techniques to emerging approaches using natural language prompts. We categorize model architectures, control strategies, and feature representations, while also summarizing challenges, datasets, and evaluations in controllable TTS. This survey aims to guide researchers and practitioners by offering a clear taxonomy and highlighting future directions in this fast-evolving field.
 
-📚 **If you find our survey useful for your research, please consider 📚citing📚 our [EMNLP 2025 main conference paper](https://aclanthology.org/2025.emnlp-main.40/).**
+📚 **If you find our survey or paper library useful in your research, please cite our [EMNLP 2025 paper](https://aclanthology.org/2025.emnlp-main.40/).** [BibTeX](#citation)
 
 🎞️ **Video introductions for our paper**: [YouTube (English)](https://youtu.be/xheiAT6_-rA), [Bilibili (Chinese)](https://www.bilibili.com/video/BV1WD4EzLEHC)
 
@@ -38,6 +38,7 @@ Text-to-speech (TTS) has advanced from generating natural-sounding speech to ena
 * [Autoregressive Controllable TTS](#autoregressive-controllable-tts)
 * [Datasets](#datsets)
 * [Evaluation](#evaluation)
+* [Citation](#citation)
 * [Star History](#star-history)
 
 ## Follow-up Papers 🔥🔥🔥 (Newest First)
@@ -627,6 +628,33 @@ A summary of open-source datasets for controllable TTS:
 | ABX Test | Subjective | Perceptual similarity | ✓ |
 
 GT: Ground truth, $\downarrow$: Lower is better, $\uparrow$: Higher is better.
+
+## Citation
+
+If you use this survey or paper library in your research, please cite [Xie et al. (EMNLP 2025)](https://aclanthology.org/2025.emnlp-main.40/).
+
+```bibtex
+@inproceedings{xie-etal-2025-towards,
+    title = "Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey",
+    author = "Xie, Tianxin and
+              Rong, Yan and
+              Zhang, Pengfei and
+              Wang, Wenwu and
+              Liu, Li",
+    editor = "Christodoulopoulos, Christos and
+              Chakraborty, Tanmoy and
+              Rose, Carolyn and
+              Peng, Violet",
+    booktitle = "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+    month = nov,
+    year = "2025",
+    address = "Suzhou, China",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.emnlp-main.40/",
+    doi = "10.18653/v1/2025.emnlp-main.40",
+    pages = "764--791"
+}
+```
 
 ## Star History
 
