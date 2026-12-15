@@ -55,7 +55,21 @@ async function copyCitation() {
 
 <style scoped>
 .cite {
-  color: #344364;
+  flex-shrink: 0;
+  padding: 8px 15px;
+  border-radius: 9px;
+  background: #d9233b;
+  color: white;
+  font-weight: 680;
+  box-shadow: 0 3px 8px #b6173026;
+  transition: background-color 150ms ease;
+}
+.cite:hover {
+  background: #b91830;
+  color: white;
+}
+.cite:focus-visible {
+  outline-color: #b91830;
 }
 .citation {
   margin: auto;
@@ -124,6 +138,9 @@ textarea {
   color: white;
 }
 @media (max-width: 800px) {
+  .cite {
+    padding: 8px 11px;
+  }
   .cite svg {
     display: none;
   }

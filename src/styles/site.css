@@ -731,7 +731,7 @@ body:has(dialog[open]) {
     width: 91%;
   }
   header nav {
-    gap: 13px;
+    gap: clamp(9px, 10vw - 34px, 13px);
     font-size: 12px;
   }
   .brand {
