@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T08:25:18.732Z",
-  "lastSync": "2026-12-15T08:47:56.364Z",
+  "updated": "2026-12-16T12:29:16.451Z",
+  "lastSync": "2026-12-16T12:29:16.451Z",
   "citation": "@inproceedings{xie-etal-2025-towards,\n    title = \"Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey\",\n    author = \"Xie, Tianxin and\n              Rong, Yan and\n              Zhang, Pengfei and\n              Wang, Wenwu and\n              Liu, Li\",\n    editor = \"Christodoulopoulos, Christos and\n              Chakraborty, Tanmoy and\n              Rose, Carolyn and\n              Peng, Violet\",\n    booktitle = \"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.emnlp-main.40/\",\n    doi = \"10.18653/v1/2025.emnlp-main.40\",\n    pages = \"764--791\"\n}",
   "papers": [
     {
@@ -7962,6 +7962,28 @@
       "arxiv": "2504.11002",
       "source": "Curated",
       "abstract": "Audiobook generation aims to create rich, immersive listening experiences from multimodal inputs, but current approaches face three critical challenges: (1) the lack of synergistic generation of diverse audio types (e.g., speech, sound effects, and music) with precise temporal and semantic alignment; (2) the difficulty in conveying expressive, fine-grained emotions, which often results in machine-like vocal outputs; and (3) the absence of automated evaluation frameworks that align with human preferences for complex and diverse audio. To address these issues, we propose Dopamine Audiobook, a novel unified training-free multi-agent system, where a multimodal large language model (MLLM) serves two specialized roles (i.e., speech designer and audio designer) for emotional, human-like, and immersive audiobook generation and evaluation. Specifically, we firstly propose a flow-based, context-aware framework for diverse audio generation with word-level semantic and temporal alignment. To enhance expressiveness, we then design word-level paralinguistic augmentation, utterance-level prosody retrieval, and adaptive TTS model selection. Finally, for evaluation, we introduce a novel MLLM-based evaluation framework incorporating self-critique, perspective-taking, and psychological MagicEmo prompts to ensure human-aligned and self-aligned assessments. Experimental results demonstrate that our method achieves state-of-the-art (SOTA) performance on multiple metrics. Importantly, our evaluation framework shows better alignment with human preferences and transferability across audio tasks."
+    },
+    {
+      "arxiv": "2612.24460",
+      "title": "Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters",
+      "abstract": "Speech synthesisers that cover many languages and clone voices have hundreds of millions of parameters and need a graphics card; those of a few million run on a processor but serve one language each. We build one model of 4.6 million parameters that speaks eight languages as text arrives, on one processor core. First, voice and language enter the network as separate lookup tables, so that a voice recorded in one language reads the other seven with no speaker recorded in two. Second, attention and convolutions see only chunks of words and the past, so that streamed and whole-utterance audio match to 59 dB below the signal, at a cost of 0.19 in predicted naturalness and none in word error. Third, losses that match the temporal spread of pitch and spectral envelope to recordings reduce over-smoothing that made low voices robotic and that word error missed. On 123 hours of public recordings the model reaches a mean word error rate of 2.4%, 0.9 points below Piper and 6.7 below MMS-TTS (4.4 without Arabic), at 16-69 times real time on one core and 13-80 ms of computation to first audio. A 5.0-million-parameter variant clones unseen voices with lower word error than XTTS-v2 and OmniVoice but lower speaker similarity; with two speaker networks as judges in training, a cloned voice is as similar to its speaker in other languages as in English. Code and model are released.",
+      "date": "2026-12-15",
+      "authors": "Andrija Petrović, Boris Delibašić, Miloš Milićević, Vasilije Todorović",
+      "source": "Auto-added",
+      "venue": "arXiv",
+      "tags": [
+        "multilingual",
+        "streaming",
+        "voice-cloning",
+        "low-latency"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.24460"
+        }
+      ],
+      "added": "2026-12-16T12:29:16.451Z"
     },
     {
       "arxiv": "2612.21896",
