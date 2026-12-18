@@ -1,8 +1,28 @@
 {
-  "updated": "2026-12-18T13:11:54.777Z",
-  "lastSync": "2026-12-18T13:11:54.777Z",
+  "updated": "2026-12-18T14:47:39.135Z",
+  "lastSync": "2026-12-18T14:47:39.135Z",
   "citation": "@inproceedings{xie-etal-2025-towards,\n    title = \"Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey\",\n    author = \"Xie, Tianxin and\n              Rong, Yan and\n              Zhang, Pengfei and\n              Wang, Wenwu and\n              Liu, Li\",\n    editor = \"Christodoulopoulos, Christos and\n              Chakraborty, Tanmoy and\n              Rose, Carolyn and\n              Peng, Violet\",\n    booktitle = \"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.emnlp-main.40/\",\n    doi = \"10.18653/v1/2025.emnlp-main.40\",\n    pages = \"764--791\"\n}",
   "papers": [
+    {
+      "title": "Human Evaluation of LLM-Generated Prosody for Spoken Mathematical Formulas",
+      "authors": "Volbach, Peter, and Tim Schlippe.",
+      "venue": "NLPIR 2026",
+      "date": "2026-12",
+      "tags": [
+        "prosody",
+        "llm",
+        "ssml",
+        "evaluation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://research-karlsruhe.de/pubs/NLPIR2026_Volbach+Schlippe_LLMGeneratedProsody4SpokenMathematicalFormulas.pdf"
+        }
+      ],
+      "source": "Curated",
+      "added": "2026-12-18T14:47:39.135Z"
+    },
     {
       "title": "To Vowelize or Not? Inference-Time Diacritization for Zero-Shot Saudi Arabic Text-to-Speech",
       "authors": "Abdelkhalik, Amr, Yara Ibrahim, Sarah Khamis, and Ahmed Hassanein.",
