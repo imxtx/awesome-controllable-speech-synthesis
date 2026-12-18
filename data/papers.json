@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T12:29:16.451Z",
-  "lastSync": "2026-12-17T07:21:43.884Z",
+  "updated": "2026-12-18T06:41:43.290Z",
+  "lastSync": "2026-12-18T06:41:43.290Z",
   "citation": "@inproceedings{xie-etal-2025-towards,\n    title = \"Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey\",\n    author = \"Xie, Tianxin and\n              Rong, Yan and\n              Zhang, Pengfei and\n              Wang, Wenwu and\n              Liu, Li\",\n    editor = \"Christodoulopoulos, Christos and\n              Chakraborty, Tanmoy and\n              Rose, Carolyn and\n              Peng, Violet\",\n    booktitle = \"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.emnlp-main.40/\",\n    doi = \"10.18653/v1/2025.emnlp-main.40\",\n    pages = \"764--791\"\n}",
   "papers": [
     {
@@ -7962,6 +7962,50 @@
       "arxiv": "2504.11002",
       "source": "Curated",
       "abstract": "Audiobook generation aims to create rich, immersive listening experiences from multimodal inputs, but current approaches face three critical challenges: (1) the lack of synergistic generation of diverse audio types (e.g., speech, sound effects, and music) with precise temporal and semantic alignment; (2) the difficulty in conveying expressive, fine-grained emotions, which often results in machine-like vocal outputs; and (3) the absence of automated evaluation frameworks that align with human preferences for complex and diverse audio. To address these issues, we propose Dopamine Audiobook, a novel unified training-free multi-agent system, where a multimodal large language model (MLLM) serves two specialized roles (i.e., speech designer and audio designer) for emotional, human-like, and immersive audiobook generation and evaluation. Specifically, we firstly propose a flow-based, context-aware framework for diverse audio generation with word-level semantic and temporal alignment. To enhance expressiveness, we then design word-level paralinguistic augmentation, utterance-level prosody retrieval, and adaptive TTS model selection. Finally, for evaluation, we introduce a novel MLLM-based evaluation framework incorporating self-critique, perspective-taking, and psychological MagicEmo prompts to ensure human-aligned and self-aligned assessments. Experimental results demonstrate that our method achieves state-of-the-art (SOTA) performance on multiple metrics. Importantly, our evaluation framework shows better alignment with human preferences and transferability across audio tasks."
+    },
+    {
+      "arxiv": "2612.28948",
+      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+      "abstract": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
+      "date": "2026-12-17",
+      "authors": "Shihao Xu, Mingcong Zuo, Xinying Zhang, Zhenlin Zhang, Jiani Cheng, Wenbo Wang, Weiling Chen, Yuqi Zhang, Yuting Yan, Jingwen Jin, Haiyang Geng, Dongjie Tao, Minghao Wang",
+      "source": "Auto-added",
+      "venue": "arXiv",
+      "tags": [
+        "benchmark",
+        "emotion",
+        "dialogue",
+        "llm"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.28948"
+        }
+      ],
+      "added": "2026-12-18T06:41:43.290Z"
+    },
+    {
+      "arxiv": "2612.28911",
+      "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+      "abstract": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP). On Full-Duplex-Bench (FDB v1-v3), ALICE-Live achieves the highest reported scores on interruption response (90.5%), disfluent tool pass@1 (72.0%), and live dialogue (4.212/5, official Gemini-2.5-Flash judge), with 0.589 s p50 first audio on answered turns. With thinking on, it scores 96.4% on Big-Bench Audio. Swapping in the DeepSeek API for one submitted trial averages 83.4% across domains on all 278 $τ$-Voice v1 tasks. Offline, adding a Qwen3-Omni-30B-A3B-Instruct branch (ALICE-Omni) averages 74.3% across MMAU, MMAR, and MMSU and reaches 52.2% on AudioMC. ALICE Memory Fast runs on CPU with zero online LLM calls (26.5 ms p50), reaching 77.08% on LoCoMo10 with GPT-4o-mini and 81.23% with GPT-4.1-mini. In live trials, ALICE passes all 40 proactive cases compared with 45.0% for a matched ablation. ALICE TTS raises trilingual emotion2vec+ accuracy from 5.0-17.9% to 68.1-82.1% and lifts Chinese and English CV3-Eval Omni emotion accuracy by 12.7 and 8.7 pp, keeping untagged cloning similarity within 0.005 of stock. The Apache-2.0 runtime is on GitHub (https://github.com/kkcc-1/Alicization) and non-commercial speech weights are on Hugging Face (https://huggingface.co/kkcc-x/Alice-Live).",
+      "date": "2026-12-17",
+      "authors": "Project Alicization Team, Xiangxiang Ji, Chang Zeng, Xuan Shi, Junqing Ma, Chuanbo Hua, Xuehao Yang, Jun Liu, Xiaolong Lin",
+      "source": "Auto-added",
+      "venue": "arXiv",
+      "tags": [
+        "expressive",
+        "emotion",
+        "dialogue",
+        "llm"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.28911"
+        }
+      ],
+      "added": "2026-12-18T06:41:43.290Z"
     },
     {
       "arxiv": "2612.24460",
