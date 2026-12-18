@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T06:41:43.290Z",
-  "lastSync": "2026-12-18T06:41:43.290Z",
+  "updated": "2026-12-18T13:11:54.777Z",
+  "lastSync": "2026-12-18T13:11:54.777Z",
   "citation": "@inproceedings{xie-etal-2025-towards,\n    title = \"Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey\",\n    author = \"Xie, Tianxin and\n              Rong, Yan and\n              Zhang, Pengfei and\n              Wang, Wenwu and\n              Liu, Li\",\n    editor = \"Christodoulopoulos, Christos and\n              Chakraborty, Tanmoy and\n              Rose, Carolyn and\n              Peng, Violet\",\n    booktitle = \"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.emnlp-main.40/\",\n    doi = \"10.18653/v1/2025.emnlp-main.40\",\n    pages = \"764--791\"\n}",
   "papers": [
     {
@@ -4478,6 +4478,29 @@
       ],
       "links": [],
       "source": "Curated"
+    },
+    {
+      "title": "DUET: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech",
+      "authors": "Zhang, Xu, Longbing Cao, and Zhangkai Wu.",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS 2026)",
+      "date": "2026-06",
+      "tags": [
+        "emotion",
+        "steering",
+        "training-free"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://openreview.net/forum?id=H6xBJ7xXPy"
+        },
+        {
+          "label": "Demo",
+          "url": "https://codezx6.github.io/duet-demo-fresh/"
+        }
+      ],
+      "source": "Curated",
+      "added": "2026-12-18T13:11:54.777Z"
     },
     {
       "title": "Accent-emotion entanglement in LM-based text-to-speech systems",
