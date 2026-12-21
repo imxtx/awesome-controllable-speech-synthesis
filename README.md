@@ -1,5 +1,7 @@
 # Awesome Controllable Speech Synthesis
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 This is an evolving repo for the survey: [Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey](https://aclanthology.org/2025.emnlp-main.40/).
 
 ## Abstract
@@ -657,6 +659,10 @@ If you find our survey or paper library helpful in your research, please conside
     pages = "764--791"
 }
 ```
+
+## License
+
+Tianxin Xie licenses the original content of this repository under [MITNC-1.0 (MIT + NO CLAUDE)](./LICENSE). Earlier contributions from other authors retain their [original MIT terms](https://github.com/imxtx/awesome-controllable-speech-synthesis/blob/53e8e15eb197b8ffecac8fbad9ecaa1101e24ea5/LICENSE). Linked papers, datasets, models, and code remain subject to their respective licenses.
 
 ## Star History
 
