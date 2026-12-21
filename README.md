@@ -1,8 +1,14 @@
 # Controllable Speech Synthesis · Paper Library
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 [Browse the library](https://imxtx.github.io/awesome-controllable-speech-synthesis/) · [Edit the curated list](https://github.com/imxtx/awesome-controllable-speech-synthesis/blob/main/README.md) · [Run the update](https://github.com/imxtx/awesome-controllable-speech-synthesis/actions/workflows/update-pages.yml)
 
 This branch holds the Vue application and its paper catalog. The workflow lives on the default branch. GitHub Pages must use **GitHub Actions** as its publishing source.
+
+## License
+
+The application is licensed under [MITNC-1.0 (MIT + NO CLAUDE)](./LICENSE). Third-party dependencies, paper abstracts, and linked resources retain their own terms.
 
 ## Maintenance
 
