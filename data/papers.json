@@ -1,8 +1,226 @@
 {
-  "updated": "2026-12-22T07:36:18.004Z",
-  "lastSync": "2026-12-22T07:36:18.004Z",
+  "updated": "2026-12-22T07:58:57.246Z",
+  "lastSync": "2026-12-22T07:58:57.246Z",
   "citation": "@inproceedings{xie-etal-2025-towards,\n    title = \"Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey\",\n    author = \"Xie, Tianxin and\n              Rong, Yan and\n              Zhang, Pengfei and\n              Wang, Wenwu and\n              Liu, Li\",\n    editor = \"Christodoulopoulos, Christos and\n              Chakraborty, Tanmoy and\n              Rose, Carolyn and\n              Peng, Violet\",\n    booktitle = \"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.emnlp-main.40/\",\n    doi = \"10.18653/v1/2025.emnlp-main.40\",\n    pages = \"764--791\"\n}",
   "papers": [
+    {
+      "title": "Formant-based phonetic indicators for Text-To-Speech system quality assessment",
+      "authors": "Miniconi, Natacha, Jane Wottawa, Meysam Shamsi, and Anthony Larcher.",
+      "venue": "Speech Communication (2026): 103519",
+      "date": "2026-12",
+      "tags": [
+        "evaluation",
+        "naturalness",
+        "phonetics"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1016/j.specom.2026.103519"
+        }
+      ],
+      "doi": "10.1016/j.specom.2026.103519",
+      "source": "Curated",
+      "added": "2026-12-22T07:58:57.246Z"
+    },
+    {
+      "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+      "authors": "Project Alicization Team, et al.",
+      "venue": "arXiv",
+      "date": "2026-12-17",
+      "tags": [
+        "emotion",
+        "dialogue",
+        "voice-cloning"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.28911"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/kkcc-1/Alicization"
+        },
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/kkcc-x/Alice-Live"
+        }
+      ],
+      "arxiv": "2612.28911",
+      "source": "Curated",
+      "abstract": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP). On Full-Duplex-Bench (FDB v1-v3), ALICE-Live achieves the highest reported scores on interruption response (90.5%), disfluent tool pass@1 (72.0%), and live dialogue (4.212/5, official Gemini-2.5-Flash judge), with 0.589 s p50 first audio on answered turns. With thinking on, it scores 96.4% on Big-Bench Audio. Swapping in the DeepSeek API for one submitted trial averages 83.4% across domains on all 278 $τ$-Voice v1 tasks. Offline, adding a Qwen3-Omni-30B-A3B-Instruct branch (ALICE-Omni) averages 74.3% across MMAU, MMAR, and MMSU and reaches 52.2% on AudioMC. ALICE Memory Fast runs on CPU with zero online LLM calls (26.5 ms p50), reaching 77.08% on LoCoMo10 with GPT-4o-mini and 81.23% with GPT-4.1-mini. In live trials, ALICE passes all 40 proactive cases compared with 45.0% for a matched ablation. ALICE TTS raises trilingual emotion2vec+ accuracy from 5.0-17.9% to 68.1-82.1% and lifts Chinese and English CV3-Eval Omni emotion accuracy by 12.7 and 8.7 pp, keeping untagged cloning similarity within 0.005 of stock. The Apache-2.0 runtime is on GitHub (https://github.com/kkcc-1/Alicization) and non-commercial speech weights are on Hugging Face (https://huggingface.co/kkcc-x/Alice-Live).",
+      "added": "2026-12-18T06:41:43.290Z"
+    },
+    {
+      "title": "STOMA: a multi-speaker Greek speech corpus",
+      "authors": "Raptakis, Michail, et al.",
+      "venue": "Language Resources and Evaluation 61 (2027): 11",
+      "date": "2026-12",
+      "tags": [
+        "dataset",
+        "multi-speaker",
+        "low-resource"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://link.springer.com/article/10.1007/s10579-026-09973-1"
+        },
+        {
+          "label": "Project",
+          "url": "https://github.com/aangelakis/STOMA"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/aangelakis/STOMA"
+        }
+      ],
+      "source": "Curated",
+      "added": "2026-12-22T07:58:57.246Z"
+    },
+    {
+      "title": "Learning a semantically grounded and compositional emotional feature space for controllable mixed-emotion speech synthesis",
+      "authors": "Li, Fan, Fan Li, Xi Chen, and Xiangyan Yang.",
+      "venue": "Speech Communication 186 (2027): 103518",
+      "date": "2026-12",
+      "tags": [
+        "emotion",
+        "mixed-emotion",
+        "fine-grained-control"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1016/j.specom.2026.103518"
+        }
+      ],
+      "doi": "10.1016/j.specom.2026.103518",
+      "source": "Curated",
+      "added": "2026-12-22T07:58:57.246Z"
+    },
+    {
+      "title": "EmoSvara: A WavLM-Based Emotion Adapter for Emotion-Aware Speech Synthesis with Svara-TTS",
+      "authors": "Gond, Aniket, Dipanjan Saha, Sainik Kumar Mahata, and Dipankar Das.",
+      "venue": "SPELLL 2026, CCIS 3283 (2027), pp. 401–415",
+      "date": "2026-12",
+      "tags": [
+        "emotion",
+        "multilingual",
+        "disentanglement"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://link.springer.com/chapter/10.1007/978-3-032-47180-2_27"
+        }
+      ],
+      "source": "Curated",
+      "added": "2026-12-22T07:58:57.246Z"
+    },
+    {
+      "title": "Harnessing news speech for Manipuri TTS: MNTC development and model evaluation",
+      "authors": "Pangsatabam, Hoomexsun, Yambem Jina Chanu, and Naorem Karline Singh.",
+      "venue": "Speech Communication 186 (2027): 103520",
+      "date": "2026-12",
+      "tags": [
+        "dataset",
+        "low-resource",
+        "evaluation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1016/j.specom.2026.103520"
+        }
+      ],
+      "doi": "10.1016/j.specom.2026.103520",
+      "source": "Curated",
+      "added": "2026-12-22T07:58:57.246Z"
+    },
+    {
+      "title": "AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech",
+      "authors": "Wang, Hankun, Borui Zhang, Bohan Li, Zhihan Li, Yiwei Guo, and Kai Yu.",
+      "venue": "arXiv",
+      "date": "2026-12-14",
+      "tags": [
+        "alignment",
+        "robustness",
+        "streaming"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.21839"
+        },
+        {
+          "label": "Demo",
+          "url": "https://x-lance.github.io/AFTER/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/X-LANCE/AFTER"
+        }
+      ],
+      "arxiv": "2612.21839",
+      "source": "Curated",
+      "abstract": "Autoregressive (AR) text-to-speech (TTS) models can stream high-quality speech, making them attractive for full-duplex dialogue. However, adapting these models for full-duplex systems poses two challenges. The model must reliably synthesize difficult or long responses, and the dialogue system must know how much of a reply was spoken before an interruption. Addressing both challenges through model retraining or fine-tuning is costly, yet a pretrained TTS model's attention already encodes the correspondence between text and speech. We propose AFTER, a framework that uses this intrinsic alignment feedback for robust and alignment-aware synthesis while keeping the pretrained model frozen. We fit a Gaussian mixture hidden Markov model to each head's attention to infer its alignment state during synthesis. In Attention-Constrained Inference 2, these states guide soft masks that preserve each selected head's characteristic attention pattern and are applied efficiently within fused attention kernels. A lightweight calibrator reuses the same states to estimate text-speech alignment. Experiments across four AR TTS families show relative recognition-error reductions of up to 25.7% for English and 45.2% for Chinese on challenging inputs compared with unconstrained decoding, while preserving speaker similarity and predicted speech quality. Moreover, alignment calibration enables frozen TTS models to recover word boundaries both offline and online, achieving alignment accuracy comparable to dedicated forced aligners. Together, these results show that intrinsic alignment feedback can turn frozen pretrained AR TTS models into reliable, interruption-aware backbones for full-duplex spoken dialogue.",
+      "added": "2026-12-15T08:07:29.645Z"
+    },
+    {
+      "title": "Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue",
+      "authors": "Zhang, Siyuan, et al.",
+      "venue": "arXiv",
+      "date": "2026-12-14",
+      "tags": [
+        "emotion",
+        "dialogue",
+        "synthetic-data"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.21454"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/zwstyt/EchoLoc"
+        }
+      ],
+      "arxiv": "2612.21454",
+      "source": "Curated",
+      "abstract": "Generating contextually appropriate expressiveness requires spoken language models to render complex, fine-grained nuances. While explicit control modeling addresses this, scaling annotated data is prohibitively expensive. Existing LLM-plus-TTS pipelines provide a scalable alternative, but often entangle speaker timbre with emotion, and assume, rather than verify, that the specified controls can be acoustically realized. To overcome this, we propose EchoLoc, a zero-resource data generation paradigm dedicated to controllable, highly expressive synthesis. EchoLoc leverages a multi-agent collaboration framework to mine situated queries from fiction and plan hierarchical expressive specifications, including valence-arousal-dominance coordinates and explicit emotion trajectories. A dual-path synthesis strategy assigns global timbre and local affect to complementary disentangled configurations. To ensure these complex controls are acoustically realizable, an automated closed loop diagnoses synthesis failures and iteratively refines the specifications. Crucially, we use this high-quality corpus to train a Thinker-Talker dialogue model that embeds these explicit controls as an intermediate representation. Rather than a black-box generation, the model is trained to first think by predicting the explicit control variables based on context before it talks to render the acoustic speech. Experiments demonstrate that internalizing this explicit control planning significantly enhances the model's contextual appropriateness, making complex and controllable expressiveness a reality, while ablation studies confirm the contribution of closed-loop calibration.",
+      "added": "2026-12-15T08:07:29.645Z"
+    },
+    {
+      "title": "Hojo-TTS-Light V2 Technical Report",
+      "authors": "Wang, Feipeng, Wanli Sun, Mingjie Jin, Haihai Ren, Guohui Cui, and Dan Su.",
+      "venue": "arXiv",
+      "date": "2026-12-13",
+      "tags": [
+        "zero-shot",
+        "streaming",
+        "diffusion"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.20795"
+        },
+        {
+          "label": "Inference Code",
+          "url": "https://github.com/HojoAI/Hojo-TTS-Light-V2"
+        },
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/HojoAI/Hojo-TTS-Light-V2"
+        }
+      ],
+      "arxiv": "2612.20795",
+      "source": "Curated",
+      "abstract": "We present Hojo-TTS-Light V2, a lightweight streaming zero-shot text-to-speech (TTS) model based on the autoregressive diffusion model (ARDM) framework. Unlike conventional TTS systems that rely on discrete speech tokens, Hojo-TTS-Light V2 directly employs frame-level continuous VAE features as the modeling units of the autoregressive backbone, avoiding discrete quantization and retaining rich acoustic information for high-fidelity speech generation. To further enhance the reconstruction of fine-grained acoustic details, a diffusion-based generative head models the continuous speech latents conditioned on the autoregressive representations. To improve generation stability in this compact autoregressive architecture, we introduce Stop-Aware Reinforcement Learning (RL) as a post-training strategy following supervised fine-tuning. This further improves synthesis quality and mitigates generation instability, particularly in challenging synthesis scenarios. Extensive evaluations show that Hojo-TTS-Light V2 achieves a new performance level among models of approximately 100M parameters, attaining 1.19% CER on Seed-ZH and 1.85% WER on Seed-EN. It also achieves strong speaker similarity, with performance remaining competitive against substantially larger models without parameter-count constraints. Furthermore, we apply few-step distillation with classifier-free guidance (CFG) to substantially reduce the diffusion sampling cost, enabling synthesis with as few as 1~4 function evaluations while largely preserving intelligibility and speaker similarity. These results highlight the potential of Hojo-TTS-Light V2 for efficient on-device deployment. On an NVIDIA GeForce RTX 4090 GPU, the distilled model achieves a mean first-audio latency of 11.9 ms and a real-time factor (RTF) of 0.032, while on an Intel Xeon CPU, it achieves 105.1 ms mean first-audio latency and an RTF of 0.71.",
+      "added": "2026-12-15T08:25:18.732Z"
+    },
     {
       "title": "Human Evaluation of LLM-Generated Prosody for Spoken Mathematical Formulas",
       "authors": "Volbach, Peter, and Tim Schlippe.",
@@ -22,6 +240,104 @@
       ],
       "source": "Curated",
       "added": "2026-12-18T14:47:39.135Z"
+    },
+    {
+      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+      "authors": "Liang, Tianle, et al.",
+      "venue": "arXiv",
+      "date": "2026-12-11",
+      "tags": [
+        "expressive",
+        "distillation",
+        "reinforcement-learning"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.18324"
+        },
+        {
+          "label": "Demo",
+          "url": "https://mm-speech.github.io/WaveRL/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/MM-Speech/WaveRL"
+        }
+      ],
+      "arxiv": "2612.18324",
+      "source": "Curated",
+      "abstract": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the response text and target expressive conditions, the teacher computes the candidate speech's conditional log likelihood as an acoustic reward. We combine this reward with semantic rewards and speech quality constraints, and employ Group Relative Policy Optimization (GRPO) to optimize the student policy. Experiments on Fun-Audio-Chat-8B and StepAudio2-mini show relative improvements of 8.4\\% and 9.1\\% in VStyle Overall, and 5.6\\% and 4.4\\% in EchoMind VES, respectively, over their respective base models. VoiceBench results further show that WaveRL largely preserves general speech understanding and interaction capabilities while improving speech expressiveness.",
+      "added": "2026-12-15T08:07:29.645Z"
+    },
+    {
+      "title": "Swahili Text-to-Speech by Full Fine-Tuning of a Monolingual Neural Codec Model: System Description and the Limits of ASR-Based Evaluation",
+      "authors": "Korir, Gilbert, et al.",
+      "venue": "AI for African Languages Conference 2026, PMLR 362, pp. 63–79",
+      "date": "2026-12",
+      "tags": [
+        "adaptation",
+        "low-resource",
+        "evaluation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://proceedings.mlr.press/v362/korir26b.html"
+        },
+        {
+          "label": "Code/Benchmark",
+          "url": "https://github.com/Msingi-AI/dia_sw"
+        },
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/msingiai/dia"
+        }
+      ],
+      "source": "Curated",
+      "added": "2026-12-22T07:58:57.246Z"
+    },
+    {
+      "title": "Pocket-hu: A Small Voice-Cloning Text-to-Speech Model for Hungarian Trained on Machine-Transcribed Broadcast Speech",
+      "authors": "Anil, Anirudh, and Andela Acic.",
+      "venue": "IWCLUL 2026, pp. 80–91",
+      "date": "2026-12",
+      "tags": [
+        "voice-cloning",
+        "distillation",
+        "low-latency"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://aclanthology.org/2026.iwclul-1.9/"
+        },
+        {
+          "label": "Demo",
+          "url": "https://huggingface.co/spaces/BanatAI/ttshu"
+        }
+      ],
+      "source": "Curated",
+      "added": "2026-12-22T07:58:57.246Z"
+    },
+    {
+      "title": "Rule-based methods for pre-processing text for Uralic text-to-speech",
+      "authors": "Pirinen, Flammie A.",
+      "venue": "IWCLUL 2026, pp. 92–96",
+      "date": "2026-12",
+      "tags": [
+        "pronunciation",
+        "text-normalization",
+        "low-resource"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://aclanthology.org/2026.iwclul-1.10/"
+        }
+      ],
+      "source": "Curated",
+      "added": "2026-12-22T07:58:57.246Z"
     },
     {
       "title": "To Vowelize or Not? Inference-Time Diacritization for Zero-Shot Saudi Arabic Text-to-Speech",
@@ -215,6 +531,27 @@
       "abstract": "Achieving natural and controllable emotional expression remains a key challenge in text-to-speech (TTS) synthesis. Reinforcement learning offers a promising approach through emotion reward optimization. However, such optimization relies on reward models that can reliably recognize emotions in synthesized speech. Since human-verified emotional labels for synthesized speech are scarce, existing methods typically employ speech emotion recognition (SER) models trained on real human speech as reward models. Yet, we identify a substantial misalignment between such models and human judgments on synthesized speech. To address this issue, we curate an open-source dataset of manually filtered synthesized speech with clear emotional expression and train a de-biased emotion reward model that better aligns with human judgments. Based on this model, we introduce Dr.EMO, a post-training framework that integrates human-aligned emotion reward modeling with multi-objective group relative policy optimization to enhance emotional expressiveness while preserving general TTS capabilities. Experiments demonstrate that Dr.EMO achieves state-of-the-art emotional expressiveness among the evaluated systems, with over 90% of synthesized utterances exhibiting clear emotional expression. Our findings highlight the importance of reliable, de-biased rewards for effective emotional TTS training."
     },
     {
+      "title": "Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input",
+      "authors": "Jønck Hjuler, Maja, Tuyet Katie Nhi Tran, and Laurianne Sitbon.",
+      "venue": "arXiv",
+      "date": "2026-11-30",
+      "tags": [
+        "evaluation",
+        "listenability",
+        "style"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.40840"
+        }
+      ],
+      "arxiv": "2611.40840",
+      "source": "Curated",
+      "abstract": "With the rapid advancement of Large Language Models (LLMs), LLM-generated text is increasingly being used as input for speech synthesis, yet little is known about its listenability compared to other linguistic registers. This paper presents a preliminary study of listenability across conversational, formal written, simplified written, and LLM-generated registers in terms of listener effort and comprehension during synthesized delivery. An experiment with 47 participants measured subjective mental effort, cognitive load, and cued recall in a within subjects design. Register characteristics were examined through readability metrics and Biber's Multi-Dimensional Analysis. Our findings indicate higher listenability for synthesized speech from written sources compared to radio transcripts, demonstrating the intricacies of language and register. Furthermore, LLM-generated text was as listenable as Wikipedia-sourced text, supporting its suitability in synthetic speech applications.",
+      "added": "2026-12-15T08:07:29.645Z"
+    },
+    {
       "title": "Quantifying and Bridging the Spoken–Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis",
       "authors": "Asano, Hikaru, Yotaro Kubo, and So Kuroki.",
       "venue": "arXiv",
@@ -364,6 +701,44 @@
       "arxiv": "2611.29226",
       "source": "Curated",
       "abstract": "Autoregressive text-to-speech (TTS) with continuous speech latents avoids quantization-induced information loss, but typically relies on a latent space that is learned separately and then frozen before language-model training. Such a space must satisfy two competing requirements: it must retain enough acoustic detail for high-fidelity reconstruction, yet be sufficiently structured and regularized to support autoregressive prediction by a language model. We present Tenlai-TTS 2.0, which learns continuous speech representations through end-to-end training to balance acoustic detail with autoregressive predictability. The model comprises a speech encoder with a capacity-controlled Gaussian bottleneck, a large language model (LLM) with an autoregressive diffusion transformer (AR-DiT) head, a flow-matching (FM) mel-spectrogram decoder, and a multi-task recognition model (RM). With energy normalization and fixed-variance Gaussian noise, the bottleneck has a closed-form upper bound on its information rate. Through joint optimization with reconstruction, recognition, and next-patch prediction objectives, we learn continuous speech representations that suit all three tasks and train the LLM and AR-DiT for autoregressive generation. The LLM and AR-DiT are further optimized using differentiable reconstruction and recognition feedback on their predicted latents through the FM decoder and RM. On Seed-TTS-eval, this feedback-based optimization reduces character error rate (CER) from 0.82% to 0.74% on test-zh and from 8.32% to 7.08% on test-hard-zh, and word error rate (WER) from 1.32% to 1.27% on test-en, compared with joint training alone. Subsequent reinforcement learning further reduces CER to 6.29% on test-hard-zh and WER to 1.08% on test-en, with speaker similarity scores of 0.811, 0.766, and 0.784 on test-zh, test-en, and test-hard-zh, respectively."
+    },
+    {
+      "title": "Generative text-to-speech systems to produce emotional speech in Basque",
+      "authors": "Arriandiaga, Ander, Ibon Saratxaga Couceiro, Eva Navas Cordón, and Inma Hernáez Rioja.",
+      "venue": "IberSPEECH 2026, pp. 289–294",
+      "date": "2026-11",
+      "tags": [
+        "emotion",
+        "style",
+        "low-resource"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://www.isca-archive.org/iberspeech_2026/arriandiaga26_iberspeech.html"
+        }
+      ],
+      "source": "Curated",
+      "added": "2026-12-22T07:58:57.246Z"
+    },
+    {
+      "title": "Staged Multi-Objective Scheduling for text-to-speech training",
+      "authors": "Daza-Llin, María Pilar, Noel Solis-Verdesoto, José Luis Blanco-Murillo, and Luis Alfonso Hernández-Gómez.",
+      "venue": "IberSPEECH 2026, pp. 6–10",
+      "date": "2026-11",
+      "tags": [
+        "adaptation",
+        "speaker-similarity",
+        "training-efficiency"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://www.isca-archive.org/iberspeech_2026/dazallin26_iberspeech.html"
+        }
+      ],
+      "source": "Curated",
+      "added": "2026-12-22T07:58:57.246Z"
     },
     {
       "title": "PromptTTSD: Controllable Text to Spoken Dialogue Synthesis with Open-Ended Text Descriptions",
@@ -8178,28 +8553,6 @@
       "added": "2026-12-18T06:41:43.290Z"
     },
     {
-      "arxiv": "2612.28911",
-      "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
-      "abstract": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP). On Full-Duplex-Bench (FDB v1-v3), ALICE-Live achieves the highest reported scores on interruption response (90.5%), disfluent tool pass@1 (72.0%), and live dialogue (4.212/5, official Gemini-2.5-Flash judge), with 0.589 s p50 first audio on answered turns. With thinking on, it scores 96.4% on Big-Bench Audio. Swapping in the DeepSeek API for one submitted trial averages 83.4% across domains on all 278 $τ$-Voice v1 tasks. Offline, adding a Qwen3-Omni-30B-A3B-Instruct branch (ALICE-Omni) averages 74.3% across MMAU, MMAR, and MMSU and reaches 52.2% on AudioMC. ALICE Memory Fast runs on CPU with zero online LLM calls (26.5 ms p50), reaching 77.08% on LoCoMo10 with GPT-4o-mini and 81.23% with GPT-4.1-mini. In live trials, ALICE passes all 40 proactive cases compared with 45.0% for a matched ablation. ALICE TTS raises trilingual emotion2vec+ accuracy from 5.0-17.9% to 68.1-82.1% and lifts Chinese and English CV3-Eval Omni emotion accuracy by 12.7 and 8.7 pp, keeping untagged cloning similarity within 0.005 of stock. The Apache-2.0 runtime is on GitHub (https://github.com/kkcc-1/Alicization) and non-commercial speech weights are on Hugging Face (https://huggingface.co/kkcc-x/Alice-Live).",
-      "date": "2026-12-17",
-      "authors": "Project Alicization Team, Xiangxiang Ji, Chang Zeng, Xuan Shi, Junqing Ma, Chuanbo Hua, Xuehao Yang, Jun Liu, Xiaolong Lin",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "expressive",
-        "emotion",
-        "dialogue",
-        "llm"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.28911"
-        }
-      ],
-      "added": "2026-12-18T06:41:43.290Z"
-    },
-    {
       "arxiv": "2612.24460",
       "title": "Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters",
       "abstract": "Speech synthesisers that cover many languages and clone voices have hundreds of millions of parameters and need a graphics card; those of a few million run on a processor but serve one language each. We build one model of 4.6 million parameters that speaks eight languages as text arrives, on one processor core. First, voice and language enter the network as separate lookup tables, so that a voice recorded in one language reads the other seven with no speaker recorded in two. Second, attention and convolutions see only chunks of words and the past, so that streamed and whole-utterance audio match to 59 dB below the signal, at a cost of 0.19 in predicted naturalness and none in word error. Third, losses that match the temporal spread of pitch and spectral envelope to recordings reduce over-smoothing that made low voices robotic and that word error missed. On 123 hours of public recordings the model reaches a mean word error rate of 2.4%, 0.9 points below Piper and 6.7 below MMS-TTS (4.4 without Arabic), at 16-69 times real time on one core and 13-80 ms of computation to first audio. A 5.0-million-parameter variant clones unseen voices with lower word error than XTTS-v2 and OmniVoice but lower speaker similarity; with two speaker networks as judges in training, a cloned voice is as similar to its speaker in other languages as in English. Code and model are released.",
@@ -8244,49 +8597,6 @@
       "added": "2026-12-15T08:07:29.645Z"
     },
     {
-      "arxiv": "2612.21839",
-      "title": "AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech",
-      "abstract": "Autoregressive (AR) text-to-speech (TTS) models can stream high-quality speech, making them attractive for full-duplex dialogue. However, adapting these models for full-duplex systems poses two challenges. The model must reliably synthesize difficult or long responses, and the dialogue system must know how much of a reply was spoken before an interruption. Addressing both challenges through model retraining or fine-tuning is costly, yet a pretrained TTS model's attention already encodes the correspondence between text and speech. We propose AFTER, a framework that uses this intrinsic alignment feedback for robust and alignment-aware synthesis while keeping the pretrained model frozen. We fit a Gaussian mixture hidden Markov model to each head's attention to infer its alignment state during synthesis. In Attention-Constrained Inference 2, these states guide soft masks that preserve each selected head's characteristic attention pattern and are applied efficiently within fused attention kernels. A lightweight calibrator reuses the same states to estimate text-speech alignment. Experiments across four AR TTS families show relative recognition-error reductions of up to 25.7% for English and 45.2% for Chinese on challenging inputs compared with unconstrained decoding, while preserving speaker similarity and predicted speech quality. Moreover, alignment calibration enables frozen TTS models to recover word boundaries both offline and online, achieving alignment accuracy comparable to dedicated forced aligners. Together, these results show that intrinsic alignment feedback can turn frozen pretrained AR TTS models into reliable, interruption-aware backbones for full-duplex spoken dialogue.",
-      "date": "2026-12-14",
-      "authors": "Hankun Wang, Borui Zhang, Bohan Li, Zhihan Li, Yiwei Guo, Kai Yu",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "dialogue",
-        "autoregressive",
-        "efficiency"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.21839"
-        }
-      ],
-      "added": "2026-12-15T08:07:29.645Z"
-    },
-    {
-      "arxiv": "2612.21454",
-      "title": "Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue",
-      "abstract": "Generating contextually appropriate expressiveness requires spoken language models to render complex, fine-grained nuances. While explicit control modeling addresses this, scaling annotated data is prohibitively expensive. Existing LLM-plus-TTS pipelines provide a scalable alternative, but often entangle speaker timbre with emotion, and assume, rather than verify, that the specified controls can be acoustically realized. To overcome this, we propose EchoLoc, a zero-resource data generation paradigm dedicated to controllable, highly expressive synthesis. EchoLoc leverages a multi-agent collaboration framework to mine situated queries from fiction and plan hierarchical expressive specifications, including valence-arousal-dominance coordinates and explicit emotion trajectories. A dual-path synthesis strategy assigns global timbre and local affect to complementary disentangled configurations. To ensure these complex controls are acoustically realizable, an automated closed loop diagnoses synthesis failures and iteratively refines the specifications. Crucially, we use this high-quality corpus to train a Thinker-Talker dialogue model that embeds these explicit controls as an intermediate representation. Rather than a black-box generation, the model is trained to first think by predicting the explicit control variables based on context before it talks to render the acoustic speech. Experiments demonstrate that internalizing this explicit control planning significantly enhances the model's contextual appropriateness, making complex and controllable expressiveness a reality, while ablation studies confirm the contribution of closed-loop calibration.",
-      "date": "2026-12-14",
-      "authors": "Siyuan Zhang, Tianrui Wang, Junyu Wang, Jian Zong, Peiyuan Jiang, Xiaobao Wang, Longbiao Wang, Shihai Xiao, Wang Geng, Bo Wen, Yuexian Hou, Jianwu Dang",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "expressive",
-        "control",
-        "dialogue",
-        "emotion"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.21454"
-        }
-      ],
-      "added": "2026-12-15T08:07:29.645Z"
-    },
-    {
       "arxiv": "2612.21367",
       "title": "EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders",
       "abstract": "Neural vocoders achieve high-quality speech synthesis, yet adding new capabilities without modifying pretrained models remains challenging. Existing speech watermarking approaches mainly rely on waveform-level post-processing or are tailored to specific generative architectures, limiting their ability to exploit internal acoustic representations while preserving the original synthesis capability. We propose EchoSeal, a lightweight message-conditioned generative watermarking framework that equips frozen neural vocoders with intrinsic watermarking capability. EchoSeal introduces a plug-in adaptation interface that encodes binary messages into continuous watermark tokens and injects message-conditioned residuals into intermediate vocoder features through gated cross-attention, while keeping the pretrained backbone unchanged. By adapting internal acoustic representations rather than post-processing generated waveforms, EchoSeal preserves the pretrained generation mapping while enabling robust message recovery across feed-forward GAN and iterative diffusion vocoders. Across GAN and diffusion vocoders, EchoSeal achieves bit accuracies of 100%, 99.95%, and 99.68% on directly generated watermarked speech using BigVGAN, DiffWave, and HiFi-GAN, respectively, while the best-performing implementation retains 97.78% average accuracy under compound attacks. Relative to the corresponding frozen vocoders, PESQ decreases by no more than 0.1010, and the lightest configuration requires only 1.22M trainable parameters.",
@@ -8305,28 +8615,6 @@
         }
       ],
       "added": "2026-12-15T08:07:29.645Z"
-    },
-    {
-      "arxiv": "2612.20795",
-      "title": "Hojo-TTS-Light V2 Technical Report",
-      "abstract": "We present Hojo-TTS-Light V2, a lightweight streaming zero-shot text-to-speech (TTS) model based on the autoregressive diffusion model (ARDM) framework. Unlike conventional TTS systems that rely on discrete speech tokens, Hojo-TTS-Light V2 directly employs frame-level continuous VAE features as the modeling units of the autoregressive backbone, avoiding discrete quantization and retaining rich acoustic information for high-fidelity speech generation. To further enhance the reconstruction of fine-grained acoustic details, a diffusion-based generative head models the continuous speech latents conditioned on the autoregressive representations. To improve generation stability in this compact autoregressive architecture, we introduce Stop-Aware Reinforcement Learning (RL) as a post-training strategy following supervised fine-tuning. This further improves synthesis quality and mitigates generation instability, particularly in challenging synthesis scenarios. Extensive evaluations show that Hojo-TTS-Light V2 achieves a new performance level among models of approximately 100M parameters, attaining 1.19% CER on Seed-ZH and 1.85% WER on Seed-EN. It also achieves strong speaker similarity, with performance remaining competitive against substantially larger models without parameter-count constraints. Furthermore, we apply few-step distillation with classifier-free guidance (CFG) to substantially reduce the diffusion sampling cost, enabling synthesis with as few as 1~4 function evaluations while largely preserving intelligibility and speaker similarity. These results highlight the potential of Hojo-TTS-Light V2 for efficient on-device deployment. On an NVIDIA GeForce RTX 4090 GPU, the distilled model achieves a mean first-audio latency of 11.9 ms and a real-time factor (RTF) of 0.032, while on an Intel Xeon CPU, it achieves 105.1 ms mean first-audio latency and an RTF of 0.71.",
-      "date": "2026-12-13",
-      "authors": "Feipeng Wang, Wanli Sun, Mingjie Jin, Haihai Ren, Guohui Cui, Dan Su",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "zero-shot",
-        "low-latency",
-        "streaming",
-        "autoregressive"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.20795"
-        }
-      ],
-      "added": "2026-12-15T08:25:18.732Z"
     },
     {
       "arxiv": "2612.20609",
@@ -8407,28 +8695,6 @@
         {
           "label": "Paper",
           "url": "https://arxiv.org/abs/2612.18832"
-        }
-      ],
-      "added": "2026-12-15T08:07:29.645Z"
-    },
-    {
-      "arxiv": "2612.18324",
-      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
-      "abstract": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the response text and target expressive conditions, the teacher computes the candidate speech's conditional log likelihood as an acoustic reward. We combine this reward with semantic rewards and speech quality constraints, and employ Group Relative Policy Optimization (GRPO) to optimize the student policy. Experiments on Fun-Audio-Chat-8B and StepAudio2-mini show relative improvements of 8.4\\% and 9.1\\% in VStyle Overall, and 5.6\\% and 4.4\\% in EchoMind VES, respectively, over their respective base models. VoiceBench results further show that WaveRL largely preserves general speech understanding and interaction capabilities while improving speech expressiveness.",
-      "date": "2026-12-11",
-      "authors": "Tianle Liang, Chong Deng, Yifu Chen, Shengpeng Ji, Yijun Chen, Jingyu Lu, Qian Chen, Xiangang Li, Xiaoda Yang, Changhao Pan, Yangzhuo Li, Fan Zhuo, Zhou Zhao",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "expressive",
-        "distillation",
-        "reinforcement-learning",
-        "style"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.18324"
         }
       ],
       "added": "2026-12-15T08:07:29.645Z"
@@ -8804,26 +9070,6 @@
         {
           "label": "Paper",
           "url": "https://arxiv.org/abs/2612.00824"
-        }
-      ],
-      "added": "2026-12-15T08:07:29.645Z"
-    },
-    {
-      "arxiv": "2611.40840",
-      "title": "Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input",
-      "abstract": "With the rapid advancement of Large Language Models (LLMs), LLM-generated text is increasingly being used as input for speech synthesis, yet little is known about its listenability compared to other linguistic registers. This paper presents a preliminary study of listenability across conversational, formal written, simplified written, and LLM-generated registers in terms of listener effort and comprehension during synthesized delivery. An experiment with 47 participants measured subjective mental effort, cognitive load, and cued recall in a within subjects design. Register characteristics were examined through readability metrics and Biber's Multi-Dimensional Analysis. Our findings indicate higher listenability for synthesized speech from written sources compared to radio transcripts, demonstrating the intricacies of language and register. Furthermore, LLM-generated text was as listenable as Wikipedia-sourced text, supporting its suitability in synthetic speech applications.",
-      "date": "2026-11-30",
-      "authors": "Maja Jønck Hjuler, Tuyet Katie Nhi Tran, Laurianne Sitbon",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "dialogue",
-        "llm"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2611.40840"
         }
       ],
       "added": "2026-12-15T08:07:29.645Z"
