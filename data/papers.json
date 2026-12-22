@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T07:20:05.055Z",
-  "lastSync": "2026-12-21T11:42:12.713Z",
+  "updated": "2026-12-22T07:36:18.004Z",
+  "lastSync": "2026-12-22T07:36:18.004Z",
   "citation": "@inproceedings{xie-etal-2025-towards,\n    title = \"Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey\",\n    author = \"Xie, Tianxin and\n              Rong, Yan and\n              Zhang, Pengfei and\n              Wang, Wenwu and\n              Liu, Li\",\n    editor = \"Christodoulopoulos, Christos and\n              Chakraborty, Tanmoy and\n              Rose, Carolyn and\n              Peng, Violet\",\n    booktitle = \"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.emnlp-main.40/\",\n    doi = \"10.18653/v1/2025.emnlp-main.40\",\n    pages = \"764--791\"\n}",
   "papers": [
     {
@@ -8005,6 +8005,111 @@
       "arxiv": "2504.11002",
       "source": "Curated",
       "abstract": "Audiobook generation aims to create rich, immersive listening experiences from multimodal inputs, but current approaches face three critical challenges: (1) the lack of synergistic generation of diverse audio types (e.g., speech, sound effects, and music) with precise temporal and semantic alignment; (2) the difficulty in conveying expressive, fine-grained emotions, which often results in machine-like vocal outputs; and (3) the absence of automated evaluation frameworks that align with human preferences for complex and diverse audio. To address these issues, we propose Dopamine Audiobook, a novel unified training-free multi-agent system, where a multimodal large language model (MLLM) serves two specialized roles (i.e., speech designer and audio designer) for emotional, human-like, and immersive audiobook generation and evaluation. Specifically, we firstly propose a flow-based, context-aware framework for diverse audio generation with word-level semantic and temporal alignment. To enhance expressiveness, we then design word-level paralinguistic augmentation, utterance-level prosody retrieval, and adaptive TTS model selection. Finally, for evaluation, we introduce a novel MLLM-based evaluation framework incorporating self-critique, perspective-taking, and psychological MagicEmo prompts to ensure human-aligned and self-aligned assessments. Experimental results demonstrate that our method achieves state-of-the-art (SOTA) performance on multiple metrics. Importantly, our evaluation framework shows better alignment with human preferences and transferability across audio tasks."
+    },
+    {
+      "arxiv": "2612.34401",
+      "title": "Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony",
+      "abstract": "Commercial voice services in Uzbek need speech synthesis that is intelligible, fast enough for telephony, free of non-commercial licence restrictions, and ready for the Latin alphabet adopted in 2026, which replaces the digraphs o', g', sh and ch by ö, ğ, ş and ç. We train VITS from scratch on a proprietary single-speaker corpus of 25.67 h whose text was read without punctuation and whose audio is segmented at pauses, using the new letters directly as input units. We formalise the orthographic conversion, the corpus partition by text group, a spoken-form normaliser whose rewrite cascade and pause function produce phrases that match the segmentation of the training data, and a serving model in which deterministic synthesis enables phrase caching. Evaluated with an Uzbek speech recogniser on 200 held-out sentences, the 600k-step model reaches a character error rate of 0.44% and a word error rate of 3.06%, against 0.46% and 3.10% for the recordings; the paired bootstrap difference in WER is -0.04 [-0.96, +0.92] points. Intelligibility saturates after 400k steps, and deterministic durations lower the WER by 0.52 points (not significant). On an RTX 5090 the first audio chunk is ready after a median of 13.4 ms (real-time factor 0.010); one server process delivers 91-121 s of speech per second. The system is integrated with the FreeSWITCH telephony platform through a two-level cache.",
+      "date": "2026-12-21",
+      "authors": "Ilyos Khujayarov, Mannon Ochilov, Malika Abdullaeva, Muhammadjon Musaev",
+      "source": "Auto-added",
+      "venue": "arXiv",
+      "tags": [
+        "low-latency",
+        "dataset",
+        "evaluation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.34401"
+        }
+      ],
+      "added": "2026-12-22T07:36:18.004Z"
+    },
+    {
+      "arxiv": "2612.34272",
+      "title": "SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment",
+      "abstract": "Fine-grained speech-text alignment, such as understanding subtle shifts in speaking rate or vocal delivery, requires audio-text models to assign high similarity to accurate descriptions, while distinguishing them from inaccurate ones. We introduce Structured Local Supervision (SLS), a framework that adapts pretrained audio-text models using structured captions with SigLIP and supervised contrastive learning. Accurate captions encourage invariance to paraphrasing and partial descriptions, while inaccurate captions define targeted attribute contrasts and guide in-batch audio-negative mining. Across three backbone families, SLS improves speech retrieval, classification, and fine-grained ranking over the pretrained checkpoints. Compared with standard SigLIP fine-tuning, structured captions account for most of the ranking gains but reduce speech retrieval accuracy. Adding bidirectional local supervision further improves classification across all three backbones. In a listening study, the adapted encoders correlate more closely with human ratings of text-to-speech instruction adherence than their pretrained counterparts, without training on these ratings.",
+      "date": "2026-12-21",
+      "authors": "Heng-Jui Chang, Kai-Wei Chang, Alexander H. Liu, Saurabhchand Bhati, Mrudula Athi, Anton Ratnarajah, Amit Chhetri, James Glass",
+      "source": "Auto-added",
+      "venue": "arXiv",
+      "tags": [
+        "instruction"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.34272"
+        }
+      ],
+      "added": "2026-12-22T07:36:18.004Z"
+    },
+    {
+      "arxiv": "2612.34177",
+      "title": "FlowVQ: A Flow-based Speech Quantification and Reconstruction Method for Neural Codec in Speech Communication",
+      "abstract": "In speech communication, there is a longstanding trade-off between low bitrates and high speech quality, and neural speech codecs have emerged as a key technique for alleviating this conflict. However, mainstream codecs heavily rely on residual vector quantization (RVQ), whose stage-wise nearest-neighbor assignment inherently leads to inefficient bandwidth utilization and cumulative quantization errors. To overcome the intrinsic limitations of RVQ, we propose FlowVQ, a generative feature-space quantization strategy that replaces the multi-layer hierarchy with synergy of a single-layer codebook and conditional flow matching (CFM). Specifically, we design a Zipformer-based vector field estimator only conditioned on discrete primary vectors, which is subsequently optimized via masking strategies and multi-domain fine-tuning to minimize generation mismatch and ensure high acoustic fidelity. Serving as a plug-and-play enhancement module, FlowVQ seamlessly integrates into existing pretrained backbones, such as X-Codec and DAC. Extensive experiments demonstrate that our approach achieves superior comprehensive performance across various objective metrics at equivalent bitrates. Most notably, at an ultra-low bitrate of just 0.5 kbps, FlowVQ_X-Codec achieves a UTMOS of 4.1804, surpassing both the 4~kbps full-RVQ baseline and even the ground-truth audio in perceptual listening quality. By mitigating the perception-distortion trade-off, FlowVQ drastically reduces bandwidth consumption while delivering exceptional speech quality. Code and models are available at https://github.com/fsijphfsfhuiawe/FlowVQ.",
+      "date": "2026-12-21",
+      "authors": "Yifan Liao, Gang Li, Chenyu Liu, Xingwei Sun, Yadong Niu, Heinrich Dinkel, Yuhong Yang, Weiping Tu, Jian Luan",
+      "source": "Auto-added",
+      "venue": "arXiv",
+      "tags": [
+        "codec",
+        "flow-matching",
+        "efficiency"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.34177"
+        }
+      ],
+      "added": "2026-12-22T07:36:18.004Z"
+    },
+    {
+      "arxiv": "2612.33701",
+      "title": "RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing",
+      "abstract": "Speech reveals not only linguistic content and speaker identity, but also static traits such as age presentation, gender presentation, pitch, and voice quality, which can support profiling or unwanted inference. Although speaker anonymization aims to reduce such risks, most systems modify the speaker representation as a single identity variable, offering limited control over which traits are changed, preserved, or traded off against utility. To address this problem, we propose RAFT-Edit, a rectified-flow editor for controllable static-trait manipulation in normalized speaker-embedding space. Because paired recordings with controlled single-trait changes are unavailable, RAFT-Edit learns from real source-target transport pairs in embedding space using weakly supervised relative attribute rankers. By editing only the speaker embedding during resynthesis, RAFT-Edit provides a controllable tool for privacy-aware speech synthesis and studying how individual static-trait changes affect linkability and intelligibility in edited speech. Experiments show that requested trait changes are reflected consistently in synthesized speech and that, under a fixed-ASV evaluation with original enrollment and edited trials, single-axis trait edits can increase original-edited EER while preserving ASR intelligibility.",
+      "date": "2026-12-20",
+      "authors": "Waris Quamer, Mu-Ruei Tseng, Ghady Nasrallah, Ricardo Gutierrez-Osuna",
+      "source": "Auto-added",
+      "venue": "arXiv",
+      "tags": [
+        "editing",
+        "control",
+        "speaker-identity",
+        "evaluation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.33701"
+        }
+      ],
+      "added": "2026-12-22T07:36:18.004Z"
+    },
+    {
+      "arxiv": "2612.33294",
+      "title": "PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning",
+      "abstract": "Instruction-conditioned text-to-speech synthesis aims to render the same text and speaker identity with different expressive intents, yet recent token-based systems often respond weakly to emotion requests despite producing natural speech. We identify two breakpoints in the editing chain: an emotion label underspecifies context-appropriate delivery before planning, while a target-aware speech plan may lose its affect during realization because the reference-derived condition can retain source-affect cues alongside speaker traits. The trait-state view of vocal production suggests that expressive delivery is organized by a transient communicative state but realized through acoustics that also carry stable speaker characteristics, motivating coordinated control of both speech-token planning and native acoustic conditioning. We present PATHOS-TTS, which combines a structured five-field specification that conditions the speech-token plan on contextual delivery cues with native-condition transport that preserves the same affect target during acoustic realization. Experiments on held-out speakers across three token-based TTS backbones show consistent improvements in automatic and listener-rated target-affect control. Overall, PATHOS-TTS provides a unified, architecture-aligned framework for carrying expressive intent consistently from communicative specification through speech planning to acoustic realization. The related material is available at https://github.com/MM-Speech/PATHOS-TTS.",
+      "date": "2026-12-20",
+      "authors": "Zixun Sun, Ruisi Ye, Zikai Huang, Zhou Zhao, Mingye Xu",
+      "source": "Auto-added",
+      "venue": "arXiv",
+      "tags": [
+        "emotion",
+        "instruction",
+        "editing",
+        "expressive"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.33294"
+        }
+      ],
+      "added": "2026-12-22T07:36:18.004Z"
     },
     {
       "arxiv": "2612.30247",
