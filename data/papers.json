@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T07:28:48.438Z",
-  "lastSync": "2026-12-24T07:28:48.438Z",
+  "updated": "2026-12-25T07:42:31.969Z",
+  "lastSync": "2026-12-25T07:42:31.969Z",
   "citation": "@inproceedings{xie-etal-2025-towards,\n    title = \"Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey\",\n    author = \"Xie, Tianxin and\n              Rong, Yan and\n              Zhang, Pengfei and\n              Wang, Wenwu and\n              Liu, Li\",\n    editor = \"Christodoulopoulos, Christos and\n              Chakraborty, Tanmoy and\n              Rose, Carolyn and\n              Peng, Violet\",\n    booktitle = \"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.emnlp-main.40/\",\n    doi = \"10.18653/v1/2025.emnlp-main.40\",\n    pages = \"764--791\"\n}",
   "papers": [
     {
@@ -8380,6 +8380,50 @@
       "arxiv": "2504.11002",
       "source": "Curated",
       "abstract": "Audiobook generation aims to create rich, immersive listening experiences from multimodal inputs, but current approaches face three critical challenges: (1) the lack of synergistic generation of diverse audio types (e.g., speech, sound effects, and music) with precise temporal and semantic alignment; (2) the difficulty in conveying expressive, fine-grained emotions, which often results in machine-like vocal outputs; and (3) the absence of automated evaluation frameworks that align with human preferences for complex and diverse audio. To address these issues, we propose Dopamine Audiobook, a novel unified training-free multi-agent system, where a multimodal large language model (MLLM) serves two specialized roles (i.e., speech designer and audio designer) for emotional, human-like, and immersive audiobook generation and evaluation. Specifically, we firstly propose a flow-based, context-aware framework for diverse audio generation with word-level semantic and temporal alignment. To enhance expressiveness, we then design word-level paralinguistic augmentation, utterance-level prosody retrieval, and adaptive TTS model selection. Finally, for evaluation, we introduce a novel MLLM-based evaluation framework incorporating self-critique, perspective-taking, and psychological MagicEmo prompts to ensure human-aligned and self-aligned assessments. Experimental results demonstrate that our method achieves state-of-the-art (SOTA) performance on multiple metrics. Importantly, our evaluation framework shows better alignment with human preferences and transferability across audio tasks."
+    },
+    {
+      "arxiv": "2612.40385",
+      "title": "From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems",
+      "abstract": "Cloned voices have been shown to be more intelligible in noise than their human originals, but evidence comes largely from a single proprietary commercial system. To assess the generalisability of this benefit, we compared four open-source voice-cloning systems across ten talkers and four noise levels. Within each system, we further contrasted zero-shot and speaker-specific fine-tuning to examine how adapting model parameters to individual talkers, potentially enabling closer reproduction of talker characteristics, affects speech-in-noise intelligibility. Large-scale intelligibility evaluation using automatic speech recognition showed high correspondence with human-listener data. Cloned speech was generally more intelligible in noise than matched human originals, with larger gains for less intelligible talkers. Fun-CosyVoice3 showed the largest benefits under both cloning strategies (up to 16.2% and 11.9%, respectively). Compared with zero-shot, fine-tuning significantly improved intelligibility only for XTTS-v2 (up to 8.3%), pretrained on the smallest dataset, potentially through substantial gains in voice-cloning quality (speaker similarity and naturalness). For systems pretrained on substantially larger datasets, fine-tuning maintained or modestly improved already high zero-shot cloning quality, yet yielded little intelligibility change (F5-TTS) or significant reductions (Fish Audio and Fun-CosyVoice3, up to 3.3% and 4.6%, respectively), potentially attenuating cloning-related intelligibility benefits through closer reproduction of talker-specific characteristics. These findings highlight large-scale pretrained systems' potential for intelligibility-enhancing zero-shot cloning in personalised and assistive communication, whereas speaker-specific fine-tuning may be valuable for reproducing talker characteristics required in speech perception research and audiological assessment.",
+      "date": "2026-12-24",
+      "authors": "Yang Chao, Han Wang, Patti Adank, Josef Schlittenlacher",
+      "source": "Auto-added",
+      "venue": "arXiv",
+      "tags": [
+        "zero-shot",
+        "voice-cloning",
+        "dataset",
+        "evaluation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40385"
+        }
+      ],
+      "added": "2026-12-25T07:42:31.969Z"
+    },
+    {
+      "arxiv": "2612.39974",
+      "title": "SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It",
+      "abstract": "Recent speech LLMs can both listen and speak, typically by adapting a text LLM to speech representations. However, this adaptation demands substantial paired data and training compute, and often degrades the underlying text LLM's capabilities. We instead ask whether speech can be represented solely in plain text so that any frozen text LLM can process it directly. We propose SpeechReader, whose encoder describes an utterance's spectrogram in SpectroText, a plain-text sequence of phones annotated with their duration, pitch, loudness, and spectral shape in physical units. A decoder trained via reconstruction synthesizes speech from any SpectroText, preserving linguistic content, timing, and most acoustic properties. A frozen text LLM can then read, edit, and generate speech through SpectroText, guided by a syntax definition, and optionally few-shot examples or a learned skill. Evaluated across speech understanding, editing, and voice cloning, frontier text LLMs that have never heard audio perform strongly on most tasks even zero-shot, with few-shot prompting and learned skills yielding further gains. They achieve up to 83.7% accuracy on the speech questions of MMAU test-mini, outperforming every open speech LLM that we evaluate, and surpass the best closed-weight and open speech LLMs on compositional edits in SpeechEditBench by 6.9 and 10.4 points, while a learned skill reduces voice-cloning word error rate on Seed-TTS-eval from 28.6% to 5.4%. SpeechReader also unlocks new capabilities, such as multi-turn feedback speech editing. Finally, our analyses show that an LLM's acoustic-phonetic knowledge predicts its performance with SpectroText, suggesting that SpeechReader will naturally improve as text LLMs advance. The entire pipeline, from the SpectroText representation to the learned skills, remains human-readable and interpretable.",
+      "date": "2026-12-23",
+      "authors": "Yi-Jen Shih, Haohe Liu, Puyuan Peng, David Harwath, Abdelrahman Mohamed",
+      "source": "Auto-added",
+      "venue": "arXiv",
+      "tags": [
+        "llm",
+        "zero-shot",
+        "voice-cloning",
+        "prompt-control"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.39974"
+        }
+      ],
+      "added": "2026-12-25T07:42:31.969Z"
     },
     {
       "arxiv": "2612.38800",
