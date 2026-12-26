@@ -1,8 +1,134 @@
 {
-  "updated": "2026-12-26T07:20:13.295Z",
-  "lastSync": "2026-12-26T07:20:13.295Z",
+  "updated": "2026-12-26T07:53:21.384Z",
+  "lastSync": "2026-12-26T07:53:21.384Z",
   "citation": "@inproceedings{xie-etal-2025-towards,\n    title = \"Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey\",\n    author = \"Xie, Tianxin and\n              Rong, Yan and\n              Zhang, Pengfei and\n              Wang, Wenwu and\n              Liu, Li\",\n    editor = \"Christodoulopoulos, Christos and\n              Chakraborty, Tanmoy and\n              Rose, Carolyn and\n              Peng, Violet\",\n    booktitle = \"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.emnlp-main.40/\",\n    doi = \"10.18653/v1/2025.emnlp-main.40\",\n    pages = \"764--791\"\n}",
   "papers": [
+    {
+      "title": "RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech",
+      "authors": "Kim, Seungbeom, Junwon Moon, Hoseong Ahn, Yoonji Park, and Kyuhong Shim.",
+      "venue": "arXiv",
+      "date": "2026-12-22",
+      "tags": [
+        "speculative-decoding",
+        "distillation",
+        "low-latency"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.36890"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/slpr-lab/RAPID"
+        }
+      ],
+      "arxiv": "2612.36890",
+      "source": "Curated",
+      "abstract": "Speculative decoding (SD) accelerates autoregressive inference by verifying multiple tokens proposed by a lightweight draft model, but strict verification yields low acceptance rates in LLM-based text-to-speech (TTS), limiting the achievable speedup. Existing SD relaxation methods increase draft-token acceptance but may cause the output distribution to deviate substantially from the target distribution, degrading generation quality. We propose RAPID, which formulates relaxed SD as a KL-constrained acceptance-maximization problem and derives the optimal acceptance criterion within a KL divergence budget. We further train the draft model through distillation on target-generated trajectories to align the model under inference-time contexts. Experiments show that RAPID achieves up to 1.96x speedup over target-only inference and a better speed-quality trade-off than prior relaxation methods. We release our code for the research community at https://github.com/slpr-lab/RAPID.",
+      "added": "2026-12-24T07:28:48.438Z"
+    },
+    {
+      "title": "FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis",
+      "authors": "Chen, Yueyi, et al.",
+      "venue": "arXiv",
+      "date": "2026-12-22",
+      "tags": [
+        "instruction",
+        "style",
+        "nonverbal",
+        "evaluation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.36760"
+        },
+        {
+          "label": "Audio Samples",
+          "url": "https://anonymous.4open.science/r/FineCtrl-TTS"
+        }
+      ],
+      "arxiv": "2612.36760",
+      "source": "Curated",
+      "abstract": "Customer-service TTS requires natural, speaker-consistent speech, role-appropriate styles, controllable non-verbal events, and realistic dialogue delivery. However, conventional perceptual-quality and speaker-similarity metrics do not directly measure these behaviors. We present FineCtrl-TTS, a model-agnostic framework that combines utterance-level style and pace instructions with token-aligned non-verbal tags. We further construct FineCustomer, comprising 3,135 structured training pairs and 1,000 held-out evaluation items, and introduce ContextualHL, an auditable evaluation protocol that separately assesses style adherence, non-verbal event realization, and dialogue delivery. Our evaluation reveals fine-grained behavioral differences that are not adequately captured by the dimensions and protocols commonly used in prior TTS studies and benchmarks. Fine-tuning experiments on CosyVoice3 show ContextualHL average score boosts from 0.54 to 0.78 and from 0.43 to 0.74 on our FineCustomer-RealWorld and FineCustomer-SeedBench respectively, while conventional scores remain nearly unchanged. Ablations and human evaluation support the effectiveness of our fine-grained control design. Audio samples are available at https://anonymous.4open.science/r/FineCtrl-TTS.",
+      "added": "2026-12-24T07:28:48.438Z"
+    },
+    {
+      "title": "One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection",
+      "authors": "Subramani, Surya, Jaskirat Singh Sudan, and Hafiz Malik.",
+      "venue": "arXiv",
+      "date": "2026-12-21",
+      "tags": [
+        "voice-cloning",
+        "sampling-temperature",
+        "evaluation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.35993"
+        }
+      ],
+      "arxiv": "2612.35993",
+      "source": "Curated",
+      "abstract": "Open zero-shot text-to-speech systems expose their sampling temperature as one argument of the inference call, yet anti-spoofing corpora mostly draw their spoofs at the published default. We build GenVariSpoof, 178,495 spoofed and 34,502 bonafide clips from ten zero-shot voice-cloning systems in four families, three bonafide sources and eight temperatures per system, with seeds shared across temperatures. Temperature changes more than fine texture: at low temperature, flow-matching systems turn a noise prompt into a stationary drone and move the cloned voice away from its target, and a higher temperature carries more of an in-the-wild prompt's channel into autoregressive outputs. Run end to end, four published detectors see their equal error rate on audible E2-TTS speech rise from between 12.2 and 25.5 percent at the default to between 62.1 and 88.4 percent at temperature 0.01, and a detector head trained on one speaker's spoofs transfers to that speaker's in-the-wild deepfakes worse the colder its training spoofs: 13.5 percent equal error rate when trained at temperature 0.3 against 9.6 percent on all temperatures mixed.",
+      "added": "2026-12-24T07:28:48.438Z"
+    },
+    {
+      "title": "SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment",
+      "authors": "Chang, Heng-Jui, et al.",
+      "venue": "arXiv",
+      "date": "2026-12-21",
+      "tags": [
+        "alignment",
+        "instruction",
+        "evaluation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.34272"
+        }
+      ],
+      "arxiv": "2612.34272",
+      "source": "Curated",
+      "abstract": "Fine-grained speech-text alignment, such as understanding subtle shifts in speaking rate or vocal delivery, requires audio-text models to assign high similarity to accurate descriptions, while distinguishing them from inaccurate ones. We introduce Structured Local Supervision (SLS), a framework that adapts pretrained audio-text models using structured captions with SigLIP and supervised contrastive learning. Accurate captions encourage invariance to paraphrasing and partial descriptions, while inaccurate captions define targeted attribute contrasts and guide in-batch audio-negative mining. Across three backbone families, SLS improves speech retrieval, classification, and fine-grained ranking over the pretrained checkpoints. Compared with standard SigLIP fine-tuning, structured captions account for most of the ranking gains but reduce speech retrieval accuracy. Adding bidirectional local supervision further improves classification across all three backbones. In a listening study, the adapted encoders correlate more closely with human ratings of text-to-speech instruction adherence than their pretrained counterparts, without training on these ratings.",
+      "added": "2026-12-22T07:36:18.004Z"
+    },
+    {
+      "title": "The ICASSP 2027 Audio Editing Challenge: An Overview",
+      "authors": "Niu, Zhikang, et al.",
+      "venue": "arXiv",
+      "date": "2026-12-21",
+      "tags": [
+        "editing",
+        "instruction",
+        "benchmark"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.33900"
+        },
+        {
+          "label": "Challenge",
+          "url": "https://audio-editing-challenge.github.io/"
+        },
+        {
+          "label": "Baseline Code",
+          "url": "https://github.com/Audio-Editing-Challenge/Audio-Editing-Challenge-Baseline"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/BoJack/MMAE"
+        }
+      ],
+      "arxiv": "2612.33900",
+      "source": "Curated",
+      "added": "2026-12-26T07:53:21.384Z",
+      "abstract": "Recent generative audio models have made it increasingly feasible to modify audio through natural-language instructions, yet reliable general-purpose audio editing across speech, music, environmental sound, and their mixtures remains an open problem. On the public MMAE benchmark, early editing systems achieve below 5% Exact Match Rate (EMR), exposing a wide gap between generating plausible audio and faithfully executing complex instructions while preserving unedited content. To address this bottleneck, we organized the ICASSP 2027 Audio Editing Challenge across two complementary tracks: Track 1: Single Model Track, benchmarking intrinsic end-to-end editing capability on single-complexity tasks, and Track 2: Agent Track, evaluating autonomous multi-tool orchestration, planning, and iterative self-correction across all complexity levels. Evaluated on two unreleased, human-verified 500-item MMAE blind test sets, the challenge attracted 134 registered teams from 17 countries and regions, with 15 teams in Track 1 and 31 in Track 2 completing blind evaluation. Top systems substantially outperformed the official baselines, raising blind-test EMR from 7.00% to 21.67% in Track 1 and from 8.60% to 31.40% in Track 2."
+    },
     {
       "title": "Formant-based phonetic indicators for Text-To-Speech system quality assessment",
       "authors": "Miniconi, Natacha, Jane Wottawa, Meysam Shamsi, and Anthony Larcher.",
@@ -22,6 +148,53 @@
       "doi": "10.1016/j.specom.2026.103519",
       "source": "Curated",
       "added": "2026-12-22T07:58:57.246Z"
+    },
+    {
+      "title": "Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation",
+      "authors": "Yang, Haoyuan, et al.",
+      "venue": "ICLR 2027. arXiv:2612.30247 (2026)",
+      "date": "2026-12-18",
+      "tags": [
+        "multi-speaker",
+        "speaker-identity",
+        "speech-to-speech-translation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.30247"
+        }
+      ],
+      "arxiv": "2612.30247",
+      "source": "Curated",
+      "abstract": "We present COMUS, an end-to-end conversational multi-talker S2ST framework that jointly models speaker-attributed translation and speaker-consistent speech generation leveraging full conversational context. Built on Qwen3-Omni, COMUS adapts the Thinker to autoregressively predict a single stream of text, speaker-label, and BiCodec speech tokens, replacing the original multi-token speech-generation module. Specifically, given the entire recording, COMUS predicts speaker profile tokens for each speaker alongside semantic tokens tagged with speaker labels, indicating speaker turns within a single autoregressive generation process. To provide the required supervision, we construct SODA-SoulX, comprising approximately 26K hours of paired speaker-consistent conversational speech across English and Chinese. Experiments on real conversational datasets, including AMI and AliMeeting, demonstrate that COMUS achieves speaker-attributed ASR-BLEU of 31.9 and 20.4 for English-to-Chinese and Chinese-to-English translation, respectively, outperforming most of the cascaded baselines. Further evaluations show translation advantages under noise and overlapping speech. Subjective listening tests show consistent advantages of COMUS in speaker similarity, translation accuracy and conversational naturalness over most cascaded baselines.",
+      "added": "2026-12-21T07:20:05.055Z"
+    },
+    {
+      "title": "PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis",
+      "authors": "Quamer, Waris, and Fanjie Kong.",
+      "venue": "IEEE SLT 2026. arXiv:2612.29967 (2026)",
+      "date": "2026-12-18",
+      "tags": [
+        "dubbing",
+        "multimodal",
+        "emotion",
+        "instruction"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.29967"
+        },
+        {
+          "label": "Demo",
+          "url": "https://anonymousis23.github.io/demos/promptdub/"
+        }
+      ],
+      "arxiv": "2612.29967",
+      "source": "Curated",
+      "abstract": "Expressive dubbing resynthesis requires speech that mirrors the emotional arc and delivery style of the original performance. Many expressive TTS systems use static emotion labels, text-only prompts, or utterance-level style cues that overlook the visual and acoustic context human dubbing artists naturally use. We introduce PromptDub, a multimodal dubbing-director pipeline that converts video, audio, and script into concise, human editable natural language directions for an LLM based TTS model. A vision language model captures scene dynamics and character affect; an audio language model extracts vocal delivery cues; and an LLM fuses both into structured director prompts encoding global affect and within-utterance emotional progression. We also introduce a DTW-based emotion trajectory metric for evaluating frame-level temporal emotional coherence in synthesized speech. On the MELD-ST benchmark, PromptDub improves global emotion similarity to 0.90 (vs. 0.87), reduces emotion-trajectory DTW distance by up to 54%, and is preferred in 91% of human ABX judgments for emotion and prosody alignment over strong expressive TTS baselines, without introducing a new acoustic or vocoder backbone.",
+      "added": "2026-12-21T07:20:05.055Z"
     },
     {
       "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
@@ -1038,6 +1211,25 @@
       "abstract": "Generating long-form speech requires models to keep content, speaker identity, turn-taking, and expressive style consistent over time. Yet most open training corpora contain examples lasting only tens of seconds and open long-form benchmarks cover at most two speakers per recording. We introduce Emilia2, a 229K-hour multilingual dataset for controllable long-form speech generation. From in-the-wild data, Emilia2 constructs short utterances, single-speaker long-form speech, and multi-speaker dialogues, preserving transcripts, speaker identities, pauses, and acoustic transitions. Examples longer than five minutes account for 50.0% of single-speaker long-form hours and 66.8% of dialogue hours. To support expressive control, Emilia2 provides natural language instructions for 4.77M examples and nonverbal-vocalization tags for 933K examples. We also introduce Emilia2-testset, 23 hours of bilingual recordings of up to 30 minutes and four speakers, each speaker paired with reference audio. We train autoregressive (AR) and non-autoregressive (NAR) models on Emilia2. Our 0.6B-backbone NAR model achieves the lowest Chinese CER and English WER on TTSD-Eval (5.27%/9.93%) among compared systems, while our AR model is on par with Qwen3-TTS-12Hz-VD on InstructTTSEval (zh/en: 76.2/78.3 vs. 77.1/77.9). These results validate Emilia2 as a comprehensive data foundation for long-form speech generation and minute-scale expressive control. Demo: https://charlesnii.github.io/Emilia2-demo/."
     },
     {
+      "title": "Bridging Speech and Music Generation: A Flow-Matching Framework for Controllable Vocal Performance Synthesis",
+      "authors": "Alemany, Prudencia, and Seanna Gilliland.",
+      "venue": "Journal of Engineering Systems and Digital Innovation 3, no. 3 (2026)",
+      "date": "2026-11",
+      "tags": [
+        "singing",
+        "flow-matching",
+        "style"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://jesdi.org/index.php/home/article/view/359"
+        }
+      ],
+      "source": "Curated",
+      "added": "2026-12-26T07:53:21.384Z"
+    },
+    {
       "title": "WaveGen: Truly End-to-End Waveform Generation via Internal Spectral Trajectory Learning",
       "authors": "Lee, Sang-Hoon, and Ha-Yeong Choi.",
       "venue": "arXiv",
@@ -1882,6 +2074,25 @@
       "arxiv": "2610.22960",
       "source": "Curated",
       "abstract": "Text-to-speech models built on score matching and flow matching produce natural speech, but only by calling the decoder many times, which makes synthesis slow. Existing ways to cut the number of calls either distill from a multi-step teacher or add a stage on top of a pretrained model, leaving single-step TTS without a pretrained TTS model unexplored. We question whether pretraining a TTS model is necessary, and propose DriftTTS, which adopts generative drifting, an objective that moves iterative sampling from inference into training. Drifting assumes samples of fixed shape, whereas speech has variable length; we address this issue with segment drifting. On LJSpeech, DriftTTS matches the multi-step quality of Matcha-TTS and RapFlow-TTS in a single decoder call, while being faster. To our knowledge, this is the first application of generative drifting to text-to-speech."
+    },
+    {
+      "title": "Orchestrating Large Language, Speech Synthesis and Speech Recognition Models for Automated Generation of Shadowing Material: A Production Case Study Across Sixteen Languages",
+      "authors": "Islamović, Erkan, Mikel Telleria Mujika, Damir Fatić, and Goran Popović.",
+      "venue": "ISTAI 2026",
+      "date": "2026-10",
+      "tags": [
+        "pause-control",
+        "instruction",
+        "multilingual"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://istai.net/proceedings/2026/ISTAI2026_Paper_17.pdf"
+        }
+      ],
+      "source": "Curated",
+      "added": "2026-12-26T07:53:21.384Z"
     },
     {
       "title": "Revise-TTS: A Non-Masking Refinement Framework for Masked Diffusion Models in Text-to-Speech",
@@ -8555,72 +8766,6 @@
       "added": "2026-12-24T07:28:48.438Z"
     },
     {
-      "arxiv": "2612.36890",
-      "title": "RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech",
-      "abstract": "Speculative decoding (SD) accelerates autoregressive inference by verifying multiple tokens proposed by a lightweight draft model, but strict verification yields low acceptance rates in LLM-based text-to-speech (TTS), limiting the achievable speedup. Existing SD relaxation methods increase draft-token acceptance but may cause the output distribution to deviate substantially from the target distribution, degrading generation quality. We propose RAPID, which formulates relaxed SD as a KL-constrained acceptance-maximization problem and derives the optimal acceptance criterion within a KL divergence budget. We further train the draft model through distillation on target-generated trajectories to align the model under inference-time contexts. Experiments show that RAPID achieves up to 1.96x speedup over target-only inference and a better speed-quality trade-off than prior relaxation methods. We release our code for the research community at https://github.com/slpr-lab/RAPID.",
-      "date": "2026-12-22",
-      "authors": "Seungbeom Kim, Junwon Moon, Hoseong Ahn, Yoonji Park, Kyuhong Shim",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "distillation",
-        "autoregressive",
-        "llm",
-        "efficiency"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.36890"
-        }
-      ],
-      "added": "2026-12-24T07:28:48.438Z"
-    },
-    {
-      "arxiv": "2612.36760",
-      "title": "FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis",
-      "abstract": "Customer-service TTS requires natural, speaker-consistent speech, role-appropriate styles, controllable non-verbal events, and realistic dialogue delivery. However, conventional perceptual-quality and speaker-similarity metrics do not directly measure these behaviors. We present FineCtrl-TTS, a model-agnostic framework that combines utterance-level style and pace instructions with token-aligned non-verbal tags. We further construct FineCustomer, comprising 3,135 structured training pairs and 1,000 held-out evaluation items, and introduce ContextualHL, an auditable evaluation protocol that separately assesses style adherence, non-verbal event realization, and dialogue delivery. Our evaluation reveals fine-grained behavioral differences that are not adequately captured by the dimensions and protocols commonly used in prior TTS studies and benchmarks. Fine-tuning experiments on CosyVoice3 show ContextualHL average score boosts from 0.54 to 0.78 and from 0.43 to 0.74 on our FineCustomer-RealWorld and FineCustomer-SeedBench respectively, while conventional scores remain nearly unchanged. Ablations and human evaluation support the effectiveness of our fine-grained control design. Audio samples are available at https://anonymous.4open.science/r/FineCtrl-TTS.",
-      "date": "2026-12-22",
-      "authors": "Yueyi Chen, Xitong Chen, Yichen Xu, Kai Chang, Yizhou Peng, Changsong Liu, Eng Siong Chng, Chenyang Lyu, Yuejiao Wang",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "control",
-        "evaluation",
-        "style",
-        "instruction"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.36760"
-        }
-      ],
-      "added": "2026-12-24T07:28:48.438Z"
-    },
-    {
-      "arxiv": "2612.35993",
-      "title": "One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection",
-      "abstract": "Open zero-shot text-to-speech systems expose their sampling temperature as one argument of the inference call, yet anti-spoofing corpora mostly draw their spoofs at the published default. We build GenVariSpoof, 178,495 spoofed and 34,502 bonafide clips from ten zero-shot voice-cloning systems in four families, three bonafide sources and eight temperatures per system, with seeds shared across temperatures. Temperature changes more than fine texture: at low temperature, flow-matching systems turn a noise prompt into a stationary drone and move the cloned voice away from its target, and a higher temperature carries more of an in-the-wild prompt's channel into autoregressive outputs. Run end to end, four published detectors see their equal error rate on audible E2-TTS speech rise from between 12.2 and 25.5 percent at the default to between 62.1 and 88.4 percent at temperature 0.01, and a detector head trained on one speaker's spoofs transfers to that speaker's in-the-wild deepfakes worse the colder its training spoofs: 13.5 percent equal error rate when trained at temperature 0.3 against 9.6 percent on all temperatures mixed.",
-      "date": "2026-12-21",
-      "authors": "Surya Subramani, Jaskirat Singh Sudan, Hafiz Malik",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "zero-shot",
-        "voice-cloning",
-        "prompt-control",
-        "autoregressive"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.35993"
-        }
-      ],
-      "added": "2026-12-24T07:28:48.438Z"
-    },
-    {
       "arxiv": "2612.35814",
       "title": "Baseline Systems for the Second Low-Resource Audio Codec Challenge (LRAC 2.0)",
       "abstract": "The Low-Resource Audio Codec (LRAC) Challenge studies speech codecs that operate under simultaneous constraints on bitrate, compute, and latency. This paper describes the official baseline systems for the second edition of the challenge, LRAC 2.0. Both tracks address transparent coding at 24 kHz; Track 2 adds a 1.5-million-parameter cap and a memory-bandwidth penalty. The systems adapt and extend VoCodec, one of the strongest entries in the first LRAC Challenge, by using a time-frequency encoder and decoder, bounded causal self-attention with rotary position embeddings, and a 24-layer DAC-style residual vector quantizer. We document the training data, architecture, losses, optimization, bitrate modes, resource accounting, checkpoint selection, and evaluation procedure. Extended analyses examine how the distribution of bitrate modes during training affects the balance between 1-kbps quality and higher-rate performance, how input level affects the codec transfer function and latent representation, and how successive RVQ operating points affect decoded audio. The recipes, analytical model-design sheets, and trained checkpoints are publicly available.",
@@ -8659,25 +8804,6 @@
         {
           "label": "Paper",
           "url": "https://arxiv.org/abs/2612.34401"
-        }
-      ],
-      "added": "2026-12-22T07:36:18.004Z"
-    },
-    {
-      "arxiv": "2612.34272",
-      "title": "SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment",
-      "abstract": "Fine-grained speech-text alignment, such as understanding subtle shifts in speaking rate or vocal delivery, requires audio-text models to assign high similarity to accurate descriptions, while distinguishing them from inaccurate ones. We introduce Structured Local Supervision (SLS), a framework that adapts pretrained audio-text models using structured captions with SigLIP and supervised contrastive learning. Accurate captions encourage invariance to paraphrasing and partial descriptions, while inaccurate captions define targeted attribute contrasts and guide in-batch audio-negative mining. Across three backbone families, SLS improves speech retrieval, classification, and fine-grained ranking over the pretrained checkpoints. Compared with standard SigLIP fine-tuning, structured captions account for most of the ranking gains but reduce speech retrieval accuracy. Adding bidirectional local supervision further improves classification across all three backbones. In a listening study, the adapted encoders correlate more closely with human ratings of text-to-speech instruction adherence than their pretrained counterparts, without training on these ratings.",
-      "date": "2026-12-21",
-      "authors": "Heng-Jui Chang, Kai-Wei Chang, Alexander H. Liu, Saurabhchand Bhati, Mrudula Athi, Anton Ratnarajah, Amit Chhetri, James Glass",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "instruction"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.34272"
         }
       ],
       "added": "2026-12-22T07:36:18.004Z"
@@ -8746,50 +8872,6 @@
         }
       ],
       "added": "2026-12-22T07:36:18.004Z"
-    },
-    {
-      "arxiv": "2612.30247",
-      "title": "Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation",
-      "abstract": "We present COMUS, an end-to-end conversational multi-talker S2ST framework that jointly models speaker-attributed translation and speaker-consistent speech generation leveraging full conversational context. Built on Qwen3-Omni, COMUS adapts the Thinker to autoregressively predict a single stream of text, speaker-label, and BiCodec speech tokens, replacing the original multi-token speech-generation module. Specifically, given the entire recording, COMUS predicts speaker profile tokens for each speaker alongside semantic tokens tagged with speaker labels, indicating speaker turns within a single autoregressive generation process. To provide the required supervision, we construct SODA-SoulX, comprising approximately 26K hours of paired speaker-consistent conversational speech across English and Chinese. Experiments on real conversational datasets, including AMI and AliMeeting, demonstrate that COMUS achieves speaker-attributed ASR-BLEU of 31.9 and 20.4 for English-to-Chinese and Chinese-to-English translation, respectively, outperforming most of the cascaded baselines. Further evaluations show translation advantages under noise and overlapping speech. Subjective listening tests show consistent advantages of COMUS in speaker similarity, translation accuracy and conversational naturalness over most cascaded baselines.",
-      "date": "2026-12-18",
-      "authors": "Haoyuan Yang, Dongmei Wang, Yang Liu, Xiaohang Sun, Fanjie Kong, Zhu Liu, Rohith Mysore Vijaya Kumar, Yuzong Liu",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "dialogue",
-        "autoregressive",
-        "codec",
-        "dataset"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.30247"
-        }
-      ],
-      "added": "2026-12-21T07:20:05.055Z"
-    },
-    {
-      "arxiv": "2612.29967",
-      "title": "PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis",
-      "abstract": "Expressive dubbing resynthesis requires speech that mirrors the emotional arc and delivery style of the original performance. Many expressive TTS systems use static emotion labels, text-only prompts, or utterance-level style cues that overlook the visual and acoustic context human dubbing artists naturally use. We introduce PromptDub, a multimodal dubbing-director pipeline that converts video, audio, and script into concise, human editable natural language directions for an LLM based TTS model. A vision language model captures scene dynamics and character affect; an audio language model extracts vocal delivery cues; and an LLM fuses both into structured director prompts encoding global affect and within-utterance emotional progression. We also introduce a DTW-based emotion trajectory metric for evaluating frame-level temporal emotional coherence in synthesized speech. On the MELD-ST benchmark, PromptDub improves global emotion similarity to 0.90 (vs. 0.87), reduces emotion-trajectory DTW distance by up to 54%, and is preferred in 91% of human ABX judgments for emotion and prosody alignment over strong expressive TTS baselines, without introducing a new acoustic or vocoder backbone.",
-      "date": "2026-12-18",
-      "authors": "Waris Quamer, Fanjie Kong",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "expressive",
-        "prompt-control",
-        "multimodal",
-        "emotion"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.29967"
-        }
-      ],
-      "added": "2026-12-21T07:20:05.055Z"
     },
     {
       "arxiv": "2612.28948",
