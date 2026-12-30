@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T08:24:02.012Z",
-  "lastSync": "2026-12-29T08:24:02.012Z",
+  "updated": "2026-12-30T07:58:29.584Z",
+  "lastSync": "2026-12-30T07:58:29.584Z",
   "citation": "@inproceedings{xie-etal-2025-towards,\n    title = \"Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey\",\n    author = \"Xie, Tianxin and\n              Rong, Yan and\n              Zhang, Pengfei and\n              Wang, Wenwu and\n              Liu, Li\",\n    editor = \"Christodoulopoulos, Christos and\n              Chakraborty, Tanmoy and\n              Rose, Carolyn and\n              Peng, Violet\",\n    booktitle = \"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.emnlp-main.40/\",\n    doi = \"10.18653/v1/2025.emnlp-main.40\",\n    pages = \"764--791\"\n}",
   "papers": [
     {
@@ -8785,6 +8785,28 @@
       "arxiv": "2504.11002",
       "source": "Curated",
       "abstract": "Audiobook generation aims to create rich, immersive listening experiences from multimodal inputs, but current approaches face three critical challenges: (1) the lack of synergistic generation of diverse audio types (e.g., speech, sound effects, and music) with precise temporal and semantic alignment; (2) the difficulty in conveying expressive, fine-grained emotions, which often results in machine-like vocal outputs; and (3) the absence of automated evaluation frameworks that align with human preferences for complex and diverse audio. To address these issues, we propose Dopamine Audiobook, a novel unified training-free multi-agent system, where a multimodal large language model (MLLM) serves two specialized roles (i.e., speech designer and audio designer) for emotional, human-like, and immersive audiobook generation and evaluation. Specifically, we firstly propose a flow-based, context-aware framework for diverse audio generation with word-level semantic and temporal alignment. To enhance expressiveness, we then design word-level paralinguistic augmentation, utterance-level prosody retrieval, and adaptive TTS model selection. Finally, for evaluation, we introduce a novel MLLM-based evaluation framework incorporating self-critique, perspective-taking, and psychological MagicEmo prompts to ensure human-aligned and self-aligned assessments. Experimental results demonstrate that our method achieves state-of-the-art (SOTA) performance on multiple metrics. Importantly, our evaluation framework shows better alignment with human preferences and transferability across audio tasks."
+    },
+    {
+      "arxiv": "2612.46294",
+      "title": "LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech",
+      "abstract": "Streaming text-to-speech (TTS) and speech-output omni-modal serving balances time-to-first-audio (TTFA) and playback-continuity service-level objectives (SLOs) against per-GPU goodput. Unlike text generation, where prefill produces the first token, typical streaming TTS runs several autoregressive (AR) decode steps before the vocoder emits the first audio chunk, whereas subsequent decode steps only need to keep pace with playback. Prefill-decode disaggregation still places all decode steps on the same GPUs, trading TTFA-bounded step latency against large-batch throughput. We present LegatoServe, a goodput-optimized streaming TTS serving system coordinating execution, scheduling, and placement. LegatoServe separates first-audio generation from large-batch continuation across dedicated prefill, initial-decode, and continuation-decode pools. Requests migrate at frame boundaries while buffered audio masks the handoff, allowing continuation GPUs to form large batches without delaying TTFA. LegatoServe pairs this architecture with profile-driven capacity planning, duration-aware continuation routing, playback-slack scheduling under bursts, and a state-reuse audio detokenizer. On 24 NVIDIA H20 GPUs under a 200 ms TTFA and stall-free playback SLO, LegatoServe outperforms optimized monolithic and AR/vocoder-split baselines by up to 4.55x and 2.84x in goodput across short, medium, and mixed S2-Pro workloads. On Qwen3-TTS, where a lightweight vocoder reverses the optimal placement, our planner selects monolithic in-process detokenization on short-to-mixed workloads, avoiding the over-4x goodput loss of AR/vocoder-split, and activates P-I-C on extended-long passages for a 1.26x gain over monolithic serving. On Drama 3, a 35B mixture-of-experts model, LegatoServe on eight H20 GPUs sustains 1.39-1.40x the goodput of optimized monolithic serving and 1.70-1.91x that of AR/vocoder-split.",
+      "date": "2026-12-29",
+      "authors": "Fei Fang, Yuchu Luo, Yuhan Zhou, Bokai Xu, Shaolei Zhang, Ziyang Ma, Chen Qian",
+      "source": "Auto-added",
+      "venue": "arXiv",
+      "tags": [
+        "low-latency",
+        "streaming",
+        "autoregressive",
+        "tokenizer"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.46294"
+        }
+      ],
+      "added": "2026-12-30T07:58:29.584Z"
     },
     {
       "arxiv": "2612.43749",
