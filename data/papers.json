@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T07:58:29.584Z",
-  "lastSync": "2026-12-30T07:58:29.584Z",
+  "updated": "2026-12-31T07:59:19.967Z",
+  "lastSync": "2026-12-31T07:59:19.967Z",
   "citation": "@inproceedings{xie-etal-2025-towards,\n    title = \"Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey\",\n    author = \"Xie, Tianxin and\n              Rong, Yan and\n              Zhang, Pengfei and\n              Wang, Wenwu and\n              Liu, Li\",\n    editor = \"Christodoulopoulos, Christos and\n              Chakraborty, Tanmoy and\n              Rose, Carolyn and\n              Peng, Violet\",\n    booktitle = \"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.emnlp-main.40/\",\n    doi = \"10.18653/v1/2025.emnlp-main.40\",\n    pages = \"764--791\"\n}",
   "papers": [
     {
@@ -194,8 +194,8 @@
       ],
       "arxiv": "2612.36890",
       "source": "Curated",
-      "abstract": "Speculative decoding (SD) accelerates autoregressive inference by verifying multiple tokens proposed by a lightweight draft model, but strict verification yields low acceptance rates in LLM-based text-to-speech (TTS), limiting the achievable speedup. Existing SD relaxation methods increase draft-token acceptance but may cause the output distribution to deviate substantially from the target distribution, degrading generation quality. We propose RAPID, which formulates relaxed SD as a KL-constrained acceptance-maximization problem and derives the optimal acceptance criterion within a KL divergence budget. We further train the draft model through distillation on target-generated trajectories to align the model under inference-time contexts. Experiments show that RAPID achieves up to 1.96x speedup over target-only inference and a better speed-quality trade-off than prior relaxation methods. We release our code for the research community at https://github.com/slpr-lab/RAPID.",
-      "added": "2026-12-24T07:28:48.438Z"
+      "added": "2026-12-24T07:28:48.438Z",
+      "abstract": "Speculative decoding (SD) accelerates autoregressive inference by verifying multiple tokens proposed by a lightweight draft model, but strict verification yields low acceptance rates in LLM-based text-to-speech (TTS), limiting the achievable speedup. Existing SD relaxation methods increase draft-token acceptance but may cause the output distribution to deviate substantially from the target distribution, degrading generation quality. We propose RAPID, which formulates relaxed SD as a KL-constrained acceptance-maximization problem and derives the optimal acceptance criterion within a KL divergence budget. We further train the draft model through distillation on target-generated trajectories to align the model under inference-time contexts. Experiments show that RAPID achieves up to 1.96x speedup over target-only inference and a better speed-quality trade-off than prior relaxation methods. We release our code for the research community at https://github.com/slpr-lab/RAPID."
     },
     {
       "title": "FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis",
@@ -220,8 +220,8 @@
       ],
       "arxiv": "2612.36760",
       "source": "Curated",
-      "abstract": "Customer-service TTS requires natural, speaker-consistent speech, role-appropriate styles, controllable non-verbal events, and realistic dialogue delivery. However, conventional perceptual-quality and speaker-similarity metrics do not directly measure these behaviors. We present FineCtrl-TTS, a model-agnostic framework that combines utterance-level style and pace instructions with token-aligned non-verbal tags. We further construct FineCustomer, comprising 3,135 structured training pairs and 1,000 held-out evaluation items, and introduce ContextualHL, an auditable evaluation protocol that separately assesses style adherence, non-verbal event realization, and dialogue delivery. Our evaluation reveals fine-grained behavioral differences that are not adequately captured by the dimensions and protocols commonly used in prior TTS studies and benchmarks. Fine-tuning experiments on CosyVoice3 show ContextualHL average score boosts from 0.54 to 0.78 and from 0.43 to 0.74 on our FineCustomer-RealWorld and FineCustomer-SeedBench respectively, while conventional scores remain nearly unchanged. Ablations and human evaluation support the effectiveness of our fine-grained control design. Audio samples are available at https://anonymous.4open.science/r/FineCtrl-TTS.",
-      "added": "2026-12-24T07:28:48.438Z"
+      "added": "2026-12-24T07:28:48.438Z",
+      "abstract": "Customer-service TTS requires natural, speaker-consistent speech, role-appropriate styles, controllable non-verbal events, and realistic dialogue delivery. However, conventional perceptual-quality and speaker-similarity metrics do not directly measure these behaviors. We present FineCtrl-TTS, a model-agnostic framework that combines utterance-level style and pace instructions with token-aligned non-verbal tags. We further construct FineCustomer, comprising 3,135 structured training pairs and 1,000 held-out evaluation items, and introduce ContextualHL, an auditable evaluation protocol that separately assesses style adherence, non-verbal event realization, and dialogue delivery. Our evaluation reveals fine-grained behavioral differences that are not adequately captured by the dimensions and protocols commonly used in prior TTS studies and benchmarks. Fine-tuning experiments on CosyVoice3 show ContextualHL average score boosts from 0.54 to 0.78 and from 0.43 to 0.74 on our FineCustomer-RealWorld and FineCustomer-SeedBench respectively, while conventional scores remain nearly unchanged. Ablations and human evaluation support the effectiveness of our fine-grained control design. Audio samples are available at https://anonymous.4open.science/r/FineCtrl-TTS."
     },
     {
       "title": "One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection",
@@ -8785,6 +8785,27 @@
       "arxiv": "2504.11002",
       "source": "Curated",
       "abstract": "Audiobook generation aims to create rich, immersive listening experiences from multimodal inputs, but current approaches face three critical challenges: (1) the lack of synergistic generation of diverse audio types (e.g., speech, sound effects, and music) with precise temporal and semantic alignment; (2) the difficulty in conveying expressive, fine-grained emotions, which often results in machine-like vocal outputs; and (3) the absence of automated evaluation frameworks that align with human preferences for complex and diverse audio. To address these issues, we propose Dopamine Audiobook, a novel unified training-free multi-agent system, where a multimodal large language model (MLLM) serves two specialized roles (i.e., speech designer and audio designer) for emotional, human-like, and immersive audiobook generation and evaluation. Specifically, we firstly propose a flow-based, context-aware framework for diverse audio generation with word-level semantic and temporal alignment. To enhance expressiveness, we then design word-level paralinguistic augmentation, utterance-level prosody retrieval, and adaptive TTS model selection. Finally, for evaluation, we introduce a novel MLLM-based evaluation framework incorporating self-critique, perspective-taking, and psychological MagicEmo prompts to ensure human-aligned and self-aligned assessments. Experimental results demonstrate that our method achieves state-of-the-art (SOTA) performance on multiple metrics. Importantly, our evaluation framework shows better alignment with human preferences and transferability across audio tasks."
+    },
+    {
+      "arxiv": "2612.47688",
+      "title": "VocAxis: A Vocoder Axis for Speech Deepfake Detection Using Whitened Representations from Frozen Self-Supervised Encoders",
+      "abstract": "Speech deepfake detectors trained on a limited range of spoofing attacks often generalize poorly to unseen corpora, because speaker, content, and channel variations dominate raw self-supervised learning (SSL) representations. To address this problem, this paper proposes VocAxis, a lightweight detection framework built on a frozen SSL encoder that isolates neural vocoding cues in a whitened representation space. Specifically, we first whiten the layerwise representations using bona fide reference utterances from four corpora to equalize normal speech variability. At each layer, we then estimate a vocoder axis as the dominant direction of the paired differences between whitened reference utterances and their copies resynthesized by two neural vocoders, without using existing spoofing datasets or target-domain labels. Based on these fixed axes, we derive a training-free axis score (zero trainable parameters) by averaging standardized axial projections across layers, and formulate VocAxis as a linear classifier (24,601 trainable parameters for XLS-R 300M) combining weighted axial projections with a single learned direction in the orthogonal residual subspace. Experimental results across seven out-of-domain test sets demonstrate that the training-free score alone achieves a mean equal error rate (EER) of 10.50%, surpassing the best of seven released ASVspoof 2019 LA systems (13.36%). VocAxis further lowers the mean EER to 7.95%, versus 13.99%-15.31% for three detectors fine-tuned on the same data, and retains 8.96% under leave-one-corpus-out evaluation. Finally, channel analysis confirms that narrowband transmission and lossy compression shift bona fide speech along the vocoder axes, and that RawBoost mitigates the resulting false alarms without updating the encoder.",
+      "date": "2026-12-30",
+      "authors": "Ruikang Zhan, Yuanjun Zhao, Pengcheng Gong, Yuntao Wu",
+      "source": "Auto-added",
+      "venue": "arXiv",
+      "tags": [
+        "vocoder",
+        "dataset",
+        "evaluation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.47688"
+        }
+      ],
+      "added": "2026-12-31T07:59:19.967Z"
     },
     {
       "arxiv": "2612.46294",
