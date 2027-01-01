@@ -1,8 +1,167 @@
 {
-  "updated": "2026-12-31T07:59:19.967Z",
-  "lastSync": "2026-12-31T07:59:19.967Z",
+  "updated": "2027-01-01T08:04:17.533Z",
+  "lastSync": "2027-01-01T08:04:17.533Z",
   "citation": "@inproceedings{xie-etal-2025-towards,\n    title = \"Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey\",\n    author = \"Xie, Tianxin and\n              Rong, Yan and\n              Zhang, Pengfei and\n              Wang, Wenwu and\n              Liu, Li\",\n    editor = \"Christodoulopoulos, Christos and\n              Chakraborty, Tanmoy and\n              Rose, Carolyn and\n              Peng, Violet\",\n    booktitle = \"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.emnlp-main.40/\",\n    doi = \"10.18653/v1/2025.emnlp-main.40\",\n    pages = \"764--791\"\n}",
   "papers": [
+    {
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "authors": "Chen, Haoxing, et al.",
+      "venue": "arXiv",
+      "date": "2026-12-28",
+      "tags": [
+        "dialogue",
+        "streaming",
+        "prosody",
+        "emotion"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.44721"
+        },
+        {
+          "label": "Project",
+          "url": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/inclusionAI/LLaDA3.0-Live"
+        },
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live"
+        }
+      ],
+      "arxiv": "2612.44721",
+      "source": "Curated",
+      "added": "2027-01-01T08:04:17.533Z",
+      "abstract": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and paralinguistics. LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality."
+    },
+    {
+      "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
+      "authors": "Syllas, Georgios, Kosmas Kritsis, Georgios Paraskevopoulos, and Vassilis Katsouros.",
+      "venue": "IEEE SLT 2026. arXiv:2612.44674 (2026)",
+      "date": "2026-12",
+      "tags": [
+        "benchmark",
+        "text-normalization",
+        "code-switching"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.44674"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/athena-ilsp/athena-tts-bench"
+        },
+        {
+          "label": "Benchmark Texts",
+          "url": "https://github.com/athena-ilsp/athena-tts-bench/tree/main/datasets/slt2026"
+        }
+      ],
+      "arxiv": "2612.44674",
+      "source": "Curated",
+      "added": "2027-01-01T08:04:17.533Z",
+      "abstract": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching. We evaluate eight open-weight systems from four model families (VITS, Chatterbox, Parler-TTS, and MMS-TTS), spanning from-scratch training, Greek fine-tuning, and zero-shot use, under three text-normalization conditions (raw, deterministic rules, and a self-hosted Greek large language model). The benchmark comprises 5,040 clips; a held-out validation set pairs training-excluded natural recordings from two training speakers with matched syntheses. The framework combines normalization-aware word/character error rates, an offline stack (WhisperX, UTMOS, ECAPA speaker similarity), an LLM audio judge, and a 30-listener human study assessing how each metric aligns with listener mean opinion scores. Text normalization substantially reduces word error rate, with deterministic rules capturing most of the gain. Code-switching is hardest, and the phenomena fall into a needs-nothing, needs-rules, or needs-context taxonomy. We release the benchmark, evaluation code, prompts, and per-clip outputs to support similar evaluations in other under-served languages."
+    },
+    {
+      "title": "PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis",
+      "authors": "Jia, Wenxu, et al.",
+      "venue": "arXiv",
+      "date": "2026-12-27",
+      "tags": [
+        "non-autoregressive",
+        "alignment",
+        "low-latency"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.43749"
+        }
+      ],
+      "arxiv": "2612.43749",
+      "source": "Curated",
+      "abstract": "One-pass speech synthesis requires coordinating thousands of acoustic predictions without autoregressive decoding or iterative refinement. Training such models is equally difficult because timing and pronunciation variations across valid readings obscure which codec tokens cause a misread word. We introduce PACT-TTS, which uses word alignment for both parallel generation and fine-grained credit assignment. Predicted word boundaries establish a shared timeline across frames and codebooks while locating misread words in the model's own speech. We compare matched local edits of equal size and learn from replacements that uniquely restore the intended word. We then distill the corrected model's iterative block predictions so the one-pass model generates each word jointly with its acoustic context. Across four English benchmarks, PACT-TTS achieves the lowest latency among 19 systems, synthesizing four to five minutes of speech in under a second and running up to 412 times faster than autoregressive baselines while maintaining competitive intelligibility and predicted naturalness.",
+      "added": "2026-12-29T08:03:01.033Z"
+    },
+    {
+      "title": "SpeechScript: Text-to-Speech as Program Generation",
+      "authors": "Zheng, Zhisheng, Yi-Jen Shih, Puyuan Peng, Haohe Liu, Abdelrahman Mohamed, and David Harwath.",
+      "venue": "arXiv",
+      "date": "2026-12-26",
+      "tags": [
+        "fine-grained-control",
+        "prosody",
+        "editing",
+        "llm"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.42632"
+        },
+        {
+          "label": "Demo",
+          "url": "https://zhishengzheng.com/speechscript/"
+        }
+      ],
+      "arxiv": "2612.42632",
+      "source": "Curated",
+      "abstract": "We present SpeechScript, which casts text-to-speech synthesis as program generation. Our approach separates the acoustic properties that a language model must predict from those that a synthesizer can compute. Using only its original vocabulary, a 0.8B-parameter text-only language model writes a human-readable program with interpretable acoustic controls. The model first plans the timing and pitch of the entire utterance, then specifies source levels and formant frequencies for each phone. A differentiable source-filter renderer with about 1M learned parameters derives the harmonic structure of voiced speech from these controls and synthesizes the waveform. Users can directly edit any control, from pause durations to vowel formants, and re-render speech without rerunning the language model. We fit programs to recordings by backpropagating through the renderer and fine-tune the language model on the resulting transcript-program pairs. On the LJSpeech test set, SpeechScript achieves a word error rate of 1.34%, compared with 2.47% for FS-TTS and 5.22% for VoiceCraft. It also matches or exceeds both baselines in speaker similarity and predicted naturalness.",
+      "added": "2026-12-29T08:03:01.033Z"
+    },
+    {
+      "title": "LongSpeak: Mitigating Error Accumulation in Continuous Autoregressive Models for Long-Form TTS",
+      "authors": "Lu, Yiqing, Jiaxin Li, Chen Ye, Ziqi Liang, Tao Zhang, Jinyan Chen, and Guanjun Jiang.",
+      "venue": "arXiv",
+      "date": "2026-12-25",
+      "tags": [
+        "long-form",
+        "zero-shot",
+        "speaker-identity",
+        "benchmark"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.42061"
+        },
+        {
+          "label": "Demo",
+          "url": "https://glue-yqlu.github.io/LongSpeakDemo/"
+        },
+        {
+          "label": "Benchmark Index",
+          "url": "https://glue-yqlu.github.io/LongSpeakDemo/benchmark/Long-VoiceClone-ZH.tsv"
+        }
+      ],
+      "arxiv": "2612.42061",
+      "source": "Curated",
+      "abstract": "Continuous autoregressive models have shown strong performance in speech synthesis, yet maintaining reading accuracy and speaker consistency over long generations remains challenging. We investigate two mechanisms of error accumulation. Text delivery can progressively outpace speech, while acoustic deviations can propagate as the model repeatedly conditions on its own speech. We present LongSpeak, a continuous autoregressive model for long-form zero-shot text-to-speech. Adaptive Interleaving allows the model to request text at its own speaking pace. On-Policy Continuation Training decouples history generation from continuation supervision, allowing the model to generate a variable-length acoustic history while retaining a fixed, recorded continuation from the same speaker. Our analysis shows that, under a shared supervision target, the flow-matching objective implicitly penalizes disagreement between predictions across generated histories. In controlled replays with ten unseen speakers, on-policy training reduces this disagreement by 78.9%, even after the generated history leaves the decoder's local context. We introduce Long-VoiceClone-ZH, a benchmark comprising 750 Mandarin text-prompt pairs. Across these pairs, on-policy training reduces the number of generations reaching the per-block duration limit from 154 to one. LongSpeak and VoxCPM2 achieve comparable character error rates (7.29% and 7.57%), while LongSpeak exhibits a 79% smaller decline in speaker embedding similarity.",
+      "added": "2026-12-29T08:03:01.033Z"
+    },
+    {
+      "title": "Inspectable speech synthesis with TTS-LABO - Editable rules and a shared utterance plan",
+      "authors": "Yamamoto, Yasuhiro.",
+      "venue": "Technical Disclosure Commons, Defensive Publications Series 14329 (2026)",
+      "date": "2026-12",
+      "tags": [
+        "prosody",
+        "duration",
+        "editing"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://www.tdcommons.org/dpubs_series/14329/"
+        }
+      ],
+      "source": "Curated",
+      "added": "2027-01-01T08:04:17.533Z"
+    },
     {
       "title": "SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It",
       "authors": "Shih, Yi-Jen, Haohe Liu, Puyuan Peng, David Harwath, and Abdelrahman Mohamed.",
@@ -26,14 +185,14 @@
       ],
       "arxiv": "2612.39974",
       "source": "Curated",
-      "abstract": "Recent speech LLMs can both listen and speak, typically by adapting a text LLM to speech representations. However, this adaptation demands substantial paired data and training compute, and often degrades the underlying text LLM's capabilities. We instead ask whether speech can be represented solely in plain text so that any frozen text LLM can process it directly. We propose SpeechReader, whose encoder describes an utterance's spectrogram in SpectroText, a plain-text sequence of phones annotated with their duration, pitch, loudness, and spectral shape in physical units. A decoder trained via reconstruction synthesizes speech from any SpectroText, preserving linguistic content, timing, and most acoustic properties. A frozen text LLM can then read, edit, and generate speech through SpectroText, guided by a syntax definition, and optionally few-shot examples or a learned skill. Evaluated across speech understanding, editing, and voice cloning, frontier text LLMs that have never heard audio perform strongly on most tasks even zero-shot, with few-shot prompting and learned skills yielding further gains. They achieve up to 83.7% accuracy on the speech questions of MMAU test-mini, outperforming every open speech LLM that we evaluate, and surpass the best closed-weight and open speech LLMs on compositional edits in SpeechEditBench by 6.9 and 10.4 points, while a learned skill reduces voice-cloning word error rate on Seed-TTS-eval from 28.6% to 5.4%. SpeechReader also unlocks new capabilities, such as multi-turn feedback speech editing. Finally, our analyses show that an LLM's acoustic-phonetic knowledge predicts its performance with SpectroText, suggesting that SpeechReader will naturally improve as text LLMs advance. The entire pipeline, from the SpectroText representation to the learned skills, remains human-readable and interpretable.",
-      "added": "2026-12-25T07:42:31.969Z"
+      "added": "2026-12-25T07:42:31.969Z",
+      "abstract": "Recent speech LLMs can both listen and speak, typically by adapting a text LLM to speech representations. However, this adaptation demands substantial paired data and training compute, and often degrades the underlying text LLM's capabilities. We instead ask whether speech can be represented solely in plain text so that any frozen text LLM can process it directly. We propose SpeechReader, whose encoder describes an utterance's spectrogram in SpectroText, a plain-text sequence of phones annotated with their duration, pitch, loudness, and spectral shape in physical units. A decoder trained via reconstruction synthesizes speech from any SpectroText, preserving linguistic content, timing, and most acoustic properties. A frozen text LLM can then read, edit, and generate speech through SpectroText, guided by a syntax definition, and optionally few-shot examples or a learned skill. Evaluated across speech understanding, editing, and voice cloning, frontier text LLMs that have never heard audio perform strongly on most tasks even zero-shot, with few-shot prompting and learned skills yielding further gains. They achieve up to 83.7% accuracy on the speech questions of MMAU test-mini, outperforming every open speech LLM that we evaluate, and surpass the best closed-weight and open speech LLMs on compositional edits in SpeechEditBench by 6.9 and 10.4 points, while a learned skill reduces voice-cloning word error rate on Seed-TTS-eval from 28.6% to 5.4%. SpeechReader also unlocks new capabilities, such as multi-turn feedback speech editing. Finally, our analyses show that an LLM's acoustic-phonetic knowledge predicts its performance with SpectroText, suggesting that SpeechReader will naturally improve as text LLMs advance. The entire pipeline, from the SpectroText representation to the learned skills, remains human-readable and interpretable."
     },
     {
       "title": "Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot",
       "authors": "Asayed, Zeyad, Hossam Elsafty, Farizeh Aldabbas, David Berghaus, and Rafet Sifa.",
       "venue": "KAMIP 2026. arXiv:2612.38800 (2026)",
-      "date": "2026-12-23",
+      "date": "2026-12",
       "tags": [
         "multi-dialect",
         "self-training",
@@ -47,8 +206,8 @@
       ],
       "arxiv": "2612.38800",
       "source": "Curated",
-      "abstract": "Open text-to-speech (TTS) models now accept Arabic dialect tags, but their output is still often hard to understand. We test a simple, data-light fix: the model reads dialect transcripts (text only), an off-the-shelf speech recognizer (ASR) keeps the best of four takes per sentence, and the model is fine-tuned on its own kept takes. We apply this to five dialects (Egyptian, Saudi, Gulf, Moroccan, Tunisian), two architectures (a masked discrete-token model and a flow-matching model), and to both a general multilingual base and dialect-specialized bases. Word error rate falls in every setting, significantly in 5 of 8, without hurting predicted quality or dialect identity, including on models already fine-tuned on dialect speech, and two recognizers not used in training confirm the drop in most settings. The verifier is also the limit: replacing it with a dialect-trained ASR, masking misrecognized words, or selecting takes with a phoneme recognizer does not help, and a controlled test shows that neither a phoneme recognizer nor a diacritizing ASR reliably hears word-initial vowels. Our results suggest that correct vowels have to come from real dialect speech in the base model rather than from ASR-filtered self-training.",
-      "added": "2026-12-24T07:28:48.438Z"
+      "added": "2026-12-24T07:28:48.438Z",
+      "abstract": "Open text-to-speech (TTS) models now accept Arabic dialect tags, but their output is still often hard to understand. We test a simple, data-light fix: the model reads dialect transcripts (text only), an off-the-shelf speech recognizer (ASR) keeps the best of four takes per sentence, and the model is fine-tuned on its own kept takes. We apply this to five dialects (Egyptian, Saudi, Gulf, Moroccan, Tunisian), two architectures (a masked discrete-token model and a flow-matching model), and to both a general multilingual base and dialect-specialized bases. Word error rate falls in every setting, significantly in 5 of 8, without hurting predicted quality or dialect identity, including on models already fine-tuned on dialect speech, and two recognizers not used in training confirm the drop in most settings. The verifier is also the limit: replacing it with a dialect-trained ASR, masking misrecognized words, or selecting takes with a phoneme recognizer does not help, and a controlled test shows that neither a phoneme recognizer nor a diacritizing ASR reliably hears word-initial vowels. Our results suggest that correct vowels have to come from real dialect speech in the base model rather than from ASR-filtered self-training."
     },
     {
       "title": "Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech",
@@ -81,8 +240,8 @@
       ],
       "arxiv": "2612.38790",
       "source": "Curated",
-      "abstract": "Caesura is an English text-to-speech model that learned to talk from conversation before it learned to read. We teach it Kazakh, Russian and mixed speech without changing its architecture: Cyrillic words get their own BPE tokens, Cyrillic letters serve as phoneme symbols, and a language tag opens the text. Version 1.2 is fine-tuned from the English weights on 2,004 hours of speech, 698 of them Kazakh podcast conversation, in about 18 GPU hours. On held-out data a recogniser understands it about as well as real recordings. It reads mixed text with a character error rate of 0.015, and a G.711 phone line costs it about as much as it costs real speech. Native speakers give version 1.2 a score of 3.59 out of 5 in Kazakh, against 3.99 for ElevenLabs and 1.92 for OpenAI, but only 2.26 in Russian and 2.08 in English, a gap that the automatic measures did not show. We also measure what controls the manner of speech. Text guidance cuts English word errors by more than half but removes fillers and pauses; level guidance brings back the fillers but not the pauses. Pause tags give silences close to the requested length, and the model's own takes of texts with written-in fillers give a weak liveliness control in Kazakh and Russian. Version 1.3 adds 94 hours of acted emotional speech. A classifier then hears the intended emotion more often in Kazakh and partly in Russian, and Russian questions rise. A short clean prompt is enough to clone an unseen speaker closely. Code and weights are released under Apache-2.0.",
-      "added": "2026-12-24T07:28:48.438Z"
+      "added": "2026-12-24T07:28:48.438Z",
+      "abstract": "Caesura is an English text-to-speech model that learned to talk from conversation before it learned to read. We teach it Kazakh, Russian and mixed speech without changing its architecture: Cyrillic words get their own BPE tokens, Cyrillic letters serve as phoneme symbols, and a language tag opens the text. Version 1.2 is fine-tuned from the English weights on 2,004 hours of speech, 698 of them Kazakh podcast conversation, in about 18 GPU hours. On held-out data a recogniser understands it about as well as real recordings. It reads mixed text with a character error rate of 0.015, and a G.711 phone line costs it about as much as it costs real speech. Native speakers give version 1.2 a score of 3.59 out of 5 in Kazakh, against 3.99 for ElevenLabs and 1.92 for OpenAI, but only 2.26 in Russian and 2.08 in English, a gap that the automatic measures did not show. We also measure what controls the manner of speech. Text guidance cuts English word errors by more than half but removes fillers and pauses; level guidance brings back the fillers but not the pauses. Pause tags give silences close to the requested length, and the model's own takes of texts with written-in fillers give a weak liveliness control in Kazakh and Russian. Version 1.3 adds 94 hours of acted emotional speech. A classifier then hears the intended emotion more often in Kazakh and partly in Russian, and Russian questions rise. A short clean prompt is enough to clone an unseen speaker closely. Code and weights are released under Apache-2.0."
     },
     {
       "title": "RillTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming",
@@ -114,8 +273,8 @@
       ],
       "arxiv": "2612.38755",
       "source": "Curated",
-      "abstract": "Real-time zero-shot text-to-speech must preserve the voice of an unseen speaker while delivering audio fast enough for continuous playback. We present RillTTS, a 58M-parameter model for streaming English and Mandarin synthesis. RillTTS uses chunkwise flow matching to generate acoustic latents conditioned on the target text, a short reference recording, and previously generated chunks. Each completed chunk is decoded and released immediately. With eight sampling steps per chunk and reference audio registered in advance, RillTTS achieves a real-time factor of 0.669, below all four compact baselines. On both language subsets of Seed-TTS, it achieves higher speaker similarity than all four compact baselines, with an English word error rate of 2.86\\% and a Mandarin character error rate of 2.74\\%. Four-step distribution matching distillation further reduces the real-time factor by 59\\% and the median time to first audio by 268\\,ms, with a modest decrease in synthesis quality.",
-      "added": "2026-12-24T07:28:48.438Z"
+      "added": "2026-12-24T07:28:48.438Z",
+      "abstract": "Real-time zero-shot text-to-speech must preserve the voice of an unseen speaker while delivering audio fast enough for continuous playback. We present RillTTS, a 58M-parameter model for streaming English and Mandarin synthesis. RillTTS uses chunkwise flow matching to generate acoustic latents conditioned on the target text, a short reference recording, and previously generated chunks. Each completed chunk is decoded and released immediately. With eight sampling steps per chunk and reference audio registered in advance, RillTTS achieves a real-time factor of 0.669, below all four compact baselines. On both language subsets of Seed-TTS, it achieves higher speaker similarity than all four compact baselines, with an English word error rate of 2.86\\% and a Mandarin character error rate of 2.74\\%. Four-step distribution matching distillation further reduces the real-time factor by 59\\% and the median time to first audio by 268\\,ms, with a modest decrease in synthesis quality."
     },
     {
       "title": "VOX: Language Models Speak in Waveforms",
@@ -169,8 +328,8 @@
       ],
       "arxiv": "2612.38581",
       "source": "Curated",
-      "abstract": "Reinforcement learning (RL) post-training can effectively align text-to-speech with human preferences, yet extending it to speech expressiveness leaves two open questions: can we automatically construct expressiveness preferences to augment human annotations, thereby training a reliable judge, and can we deploy such a judge as a reward model to guide RL post-training? To answer both questions, we introduce \\textbf{ExpCritic}, a human-aligned expressiveness judge trained via \\textbf{bidirectional synthetic preference augmentation}. We first design a bidirectional synthesis pipeline that resynthesizes flat utterances into expressive ones and vice versa while preserving text and timbre, forming clean contrastive pairs without extra labeling. Augmenting human annotations with these synthetic pairs, we fine-tune an audio large language model via pairwise modeling, reaching 82.25\\% AUC (+7.14\\% over the best baseline) on \\textsc{ExpCritic-Eval} and generalizing well across related perceptual tasks. Finally, deploying ExpCritic as a reward model for GRPO in CosyVoice 3 yields 59.2\\%--76.5\\% human expressiveness win rates on SeedTTS-Eval while keeping content accuracy and speaker timbre comparable. Our code, checkpoints, and demo are available at https://github.com/QwenAudio/FunResearch/tree/main/ExpCritic",
-      "added": "2026-12-24T07:28:48.438Z"
+      "added": "2026-12-24T07:28:48.438Z",
+      "abstract": "Reinforcement learning (RL) post-training can effectively align text-to-speech with human preferences, yet extending it to speech expressiveness leaves two open questions: can we automatically construct expressiveness preferences to augment human annotations, thereby training a reliable judge, and can we deploy such a judge as a reward model to guide RL post-training? To answer both questions, we introduce \\textbf{ExpCritic}, a human-aligned expressiveness judge trained via \\textbf{bidirectional synthetic preference augmentation}. We first design a bidirectional synthesis pipeline that resynthesizes flat utterances into expressive ones and vice versa while preserving text and timbre, forming clean contrastive pairs without extra labeling. Augmenting human annotations with these synthetic pairs, we fine-tune an audio large language model via pairwise modeling, reaching 82.25\\% AUC (+7.14\\% over the best baseline) on \\textsc{ExpCritic-Eval} and generalizing well across related perceptual tasks. Finally, deploying ExpCritic as a reward model for GRPO in CosyVoice 3 yields 59.2\\%--76.5\\% human expressiveness win rates on SeedTTS-Eval while keeping content accuracy and speaker timbre comparable. Our code, checkpoints, and demo are available at https://github.com/QwenAudio/FunResearch/tree/main/ExpCritic"
     },
     {
       "title": "RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech",
@@ -317,6 +476,26 @@
       "doi": "10.1016/j.specom.2026.103519",
       "source": "Curated",
       "added": "2026-12-22T07:58:57.246Z"
+    },
+    {
+      "title": "A Corpus-Centric Framework for Assamese Neural Text-to-Speech Synthesis Using VITS2 and XTTS-v2",
+      "authors": "Talukdar, Kuwali, and Shikhar Kumar Sarma.",
+      "venue": "Computer and Decision Making: An International Journal 4, no. 1S (2026): 521–532",
+      "date": "2026-12",
+      "tags": [
+        "dataset",
+        "low-resource",
+        "adaptation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1922/comdem.v4i1S.19772"
+        }
+      ],
+      "doi": "10.1922/comdem.v4i1s.19772",
+      "source": "Curated",
+      "added": "2027-01-01T08:04:17.533Z"
     },
     {
       "title": "Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation",
@@ -896,6 +1075,26 @@
       "arxiv": "2612.01849",
       "source": "Curated",
       "abstract": "Achieving natural and controllable emotional expression remains a key challenge in text-to-speech (TTS) synthesis. Reinforcement learning offers a promising approach through emotion reward optimization. However, such optimization relies on reward models that can reliably recognize emotions in synthesized speech. Since human-verified emotional labels for synthesized speech are scarce, existing methods typically employ speech emotion recognition (SER) models trained on real human speech as reward models. Yet, we identify a substantial misalignment between such models and human judgments on synthesized speech. To address this issue, we curate an open-source dataset of manually filtered synthesized speech with clear emotional expression and train a de-biased emotion reward model that better aligns with human judgments. Based on this model, we introduce Dr.EMO, a post-training framework that integrates human-aligned emotion reward modeling with multi-objective group relative policy optimization to enhance emotional expressiveness while preserving general TTS capabilities. Experiments demonstrate that Dr.EMO achieves state-of-the-art emotional expressiveness among the evaluated systems, with over 90% of synthesized utterances exhibiting clear emotional expression. Our findings highlight the importance of reliable, de-biased rewards for effective emotional TTS training."
+    },
+    {
+      "title": "Close enough? AI-generated speech versus human recordings in Korean auditory lexical decision",
+      "authors": "이예찬 and 김동현.",
+      "venue": "Linguistic Research 43, no. 3 (2026): 899–936",
+      "date": "2026-12",
+      "tags": [
+        "evaluation",
+        "intelligibility",
+        "naturalness"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.17250/khisli.43.3.202612.008"
+        }
+      ],
+      "doi": "10.17250/khisli.43.3.202612.008",
+      "source": "Curated",
+      "added": "2027-01-01T08:04:17.533Z"
     },
     {
       "title": "Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input",
@@ -8828,69 +9027,6 @@
         }
       ],
       "added": "2026-12-30T07:58:29.584Z"
-    },
-    {
-      "arxiv": "2612.43749",
-      "title": "PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis",
-      "abstract": "One-pass speech synthesis requires coordinating thousands of acoustic predictions without autoregressive decoding or iterative refinement. Training such models is equally difficult because timing and pronunciation variations across valid readings obscure which codec tokens cause a misread word. We introduce PACT-TTS, which uses word alignment for both parallel generation and fine-grained credit assignment. Predicted word boundaries establish a shared timeline across frames and codebooks while locating misread words in the model's own speech. We compare matched local edits of equal size and learn from replacements that uniquely restore the intended word. We then distill the corrected model's iterative block predictions so the one-pass model generates each word jointly with its acoustic context. Across four English benchmarks, PACT-TTS achieves the lowest latency among 19 systems, synthesizing four to five minutes of speech in under a second and running up to 412 times faster than autoregressive baselines while maintaining competitive intelligibility and predicted naturalness.",
-      "date": "2026-12-27",
-      "authors": "Wenxu Jia, Zihan Zhang, Dongjie Fu, Xize Cheng, Yongbo He, Yaocheng Tang, Linjun Li, Wenshi Chen, Tao Jin",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "autoregressive",
-        "codec",
-        "distillation",
-        "benchmark"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.43749"
-        }
-      ],
-      "added": "2026-12-29T08:03:01.033Z"
-    },
-    {
-      "arxiv": "2612.42632",
-      "title": "SpeechScript: Text-to-Speech as Program Generation",
-      "abstract": "We present SpeechScript, which casts text-to-speech synthesis as program generation. Our approach separates the acoustic properties that a language model must predict from those that a synthesizer can compute. Using only its original vocabulary, a 0.8B-parameter text-only language model writes a human-readable program with interpretable acoustic controls. The model first plans the timing and pitch of the entire utterance, then specifies source levels and formant frequencies for each phone. A differentiable source-filter renderer with about 1M learned parameters derives the harmonic structure of voiced speech from these controls and synthesizes the waveform. Users can directly edit any control, from pause durations to vowel formants, and re-render speech without rerunning the language model. We fit programs to recordings by backpropagating through the renderer and fine-tune the language model on the resulting transcript-program pairs. On the LJSpeech test set, SpeechScript achieves a word error rate of 1.34%, compared with 2.47% for FS-TTS and 5.22% for VoiceCraft. It also matches or exceeds both baselines in speaker similarity and predicted naturalness.",
-      "date": "2026-12-26",
-      "authors": "Zhisheng Zheng, Yi-Jen Shih, Puyuan Peng, Haohe Liu, Abdelrahman Mohamed, David Harwath",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "control"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.42632"
-        }
-      ],
-      "added": "2026-12-29T08:03:01.033Z"
-    },
-    {
-      "arxiv": "2612.42061",
-      "title": "LongSpeak: Mitigating Error Accumulation in Continuous Autoregressive Models for Long-Form TTS",
-      "abstract": "Continuous autoregressive models have shown strong performance in speech synthesis, yet maintaining reading accuracy and speaker consistency over long generations remains challenging. We investigate two mechanisms of error accumulation. Text delivery can progressively outpace speech, while acoustic deviations can propagate as the model repeatedly conditions on its own speech. We present LongSpeak, a continuous autoregressive model for long-form zero-shot text-to-speech. Adaptive Interleaving allows the model to request text at its own speaking pace. On-Policy Continuation Training decouples history generation from continuation supervision, allowing the model to generate a variable-length acoustic history while retaining a fixed, recorded continuation from the same speaker. Our analysis shows that, under a shared supervision target, the flow-matching objective implicitly penalizes disagreement between predictions across generated histories. In controlled replays with ten unseen speakers, on-policy training reduces this disagreement by 78.9%, even after the generated history leaves the decoder's local context. We introduce Long-VoiceClone-ZH, a benchmark comprising 750 Mandarin text-prompt pairs. Across these pairs, on-policy training reduces the number of generations reaching the per-block duration limit from 154 to one. LongSpeak and VoxCPM2 achieve comparable character error rates (7.29% and 7.57%), while LongSpeak exhibits a 79% smaller decline in speaker embedding similarity.",
-      "date": "2026-12-25",
-      "authors": "Yiqing Lu, Jiaxin Li, Chen Ye, Ziqi Liang, Tao Zhang, Jinyan Chen, Guanjun Jiang",
-      "source": "Auto-added",
-      "venue": "arXiv",
-      "tags": [
-        "long-form",
-        "autoregressive",
-        "zero-shot",
-        "prompt-control"
-      ],
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.42061"
-        }
-      ],
-      "added": "2026-12-29T08:03:01.033Z"
     },
     {
       "arxiv": "2612.40385",
